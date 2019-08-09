@@ -9,9 +9,9 @@ nycdb --load hpd_complaints
 
 The dataset comes from the following datasets on the NYC open data portal:
 
-* [Housing Maintenance Code Complaints](https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Complaints/uwyv-629c) [(Data dictionary PDF download)](https://data.cityofnewyork.us/api/views/uwyv-629c/files/6d8919d1-2b80-4ec0-8640-d6c55461ce44?download=true&filename=Complaint%20Data%20Dictionary.pdf)
+* [Housing Maintenance Code Complaints](https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Complaints/uwyv-629c) [(data dictionary PDF download)](https://data.cityofnewyork.us/api/views/uwyv-629c/files/6d8919d1-2b80-4ec0-8640-d6c55461ce44?download=true&filename=Complaint%20Data%20Dictionary.pdf)
 
-* [Complaint Problems](https://data.cityofnewyork.us/Housing-Development/Complaint-Problems/a2nx-4u46) [(Data dictionary PDF download)](https://data.cityofnewyork.us/api/views/a2nx-4u46/files/516fa3f1-fff3-4ef4-9ec8-74da856d9cb8?download=true&filename=HPD%20Complaint%20Open%20Data.pdf)
+* [Complaint Problems](https://data.cityofnewyork.us/Housing-Development/Complaint-Problems/a2nx-4u46) [(data dictionary PDF download)](https://data.cityofnewyork.us/api/views/a2nx-4u46/files/516fa3f1-fff3-4ef4-9ec8-74da856d9cb8?download=true&filename=HPD%20Complaint%20Open%20Data.pdf)
 
 ## Tables
 
