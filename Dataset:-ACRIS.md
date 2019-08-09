@@ -17,11 +17,6 @@ ACRIS is made up the following tables:
 * acris_document_control_codes
 * acris_property_type_codes
 * acris_ucc_collateral_codes
-* 
-
-## Provenance
-The dataset comes from the NYC open data portal's [Funky Data](https://data.cityofnewyork.us/City-Government/Facilities-Database/ji82-xba5) dataset.
-
 
 ## Data dictionary
 ACRIS has two types of document "classes":
