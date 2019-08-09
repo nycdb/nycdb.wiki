@@ -19,6 +19,12 @@ We also add a few columns ourselves:
 
 * `bbl` is the 10-digit padded [Borough Block Lot (BBL)](https://github.com/nycdb/nycdb/wiki/Glossary#borough-block-lot-bbl) number for the record.
 
+## Tables
+
+This dataset has the following tables:
+
+* `my_funky_dataset` is the only table in this dataset and contains all the Funky things.
+
 ## SQL functions
 
 This dataset also adds some SQL functions to the database, located in [`sql/my_funky_dataset/functions.sql`](https://github.com/nycdb/nycdb/blob/master/src/nycdb/sql/hpd_registrations/functions.sql):
