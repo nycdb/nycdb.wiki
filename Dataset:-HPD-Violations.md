@@ -1,16 +1,16 @@
-# my_funky_dataset
+# hpd_violations
 
-The `my_funky_dataset` dataset can be added to NYCDB by running:
+The `hpd_violations` dataset can be added to NYCDB by running:
 
-> nycdb --load my_funky_dataset
+> nycdb --load hpd_violations
 
 ## Provenance
 
-The dataset comes from the NYC open data portal's [Funky Data](https://data.cityofnewyork.us/City-Government/Facilities-Database/ji82-xba5) dataset.
+The dataset comes from the NYC open data portal's [Housing Maintenance Code](https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Violations/wvxf-dwi5) dataset.
 
 ## Data dictionary
 
-You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/ji82-xba5/files/674586d5-c204-47d8-8963-fe207a295571?download=true&filename=Facilities%20Database%20Docs%202016_02_24.pdf). However, its terminology is a bit arcane, so here is a more human-readable explanation of some of the most important fields:
+You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/wvxf-dwi5/files/02c794c8-3013-49ea-9ab3-9e5998b061de?download=true&filename=HPD%20Violation%20Open%20Data%202017.pdf). However, its terminology is a bit arcane, so here is a more human-readable explanation of some of the most important fields:
 
 * `funky_id` is the Funky ID of the record, and is recorded by the city.
 * etc...
