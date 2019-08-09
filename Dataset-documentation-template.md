@@ -17,7 +17,7 @@ You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/vie
 
 We also add a few columns ourselves:
 
-* `bbl` is the 10-digit padded borough block lot (BBL) number for the record.
+* `bbl` is the 10-digit padded [Borough Block Lot (BBL)](https://github.com/nycdb/nycdb/wiki/Glossary#borough-block-lot-bbl) number for the record.
 
 ## SQL functions
 
