@@ -142,7 +142,7 @@ Following are some useful SQL queries related to the dataset.
 SELECT * 
 FROM hpd_vacateorders
 WHERE 
-	rescinddate IS NULL AND # has not been rescinded
-	primaryvacatereason = 'Illegal Occupancy' AND
-	date_part('year', vacateeffectivedate) = date_part('year', CURRENT_DATE);
+  rescinddate IS NULL AND # has not been rescinded
+  primaryvacatereason = 'Illegal Occupancy' AND
+  date_part('year', vacateeffectivedate) = date_part('year', CURRENT_DATE);
 ```
