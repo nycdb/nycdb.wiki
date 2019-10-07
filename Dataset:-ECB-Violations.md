@@ -12,7 +12,7 @@ The dataset comes from the NYC open data portal's [DOB ECB Violations](https://d
 
 > Violations by the Department of Buildings that are adjudicated by OATH/ECB. There may also be a [DOB violation](https://github.com/nycdb/nycdb/wiki/Dataset:-DOB-Violations).
 
-ECB Violations from this dataset can also be connected to records in the [OATH Hearings]() for get additional information. For more details on how to do this, see [this example query](#get-information-about-oath-hearings-associated-with-a-violation).
+ECB Violations from this dataset can also be connected to records in the [OATH Hearings](https://github.com/nycdb/nycdb/wiki/Dataset:-OATH-Hearings) for get additional information. For more details on how to do this, see [this example query](#get-information-about-oath-hearings-associated-with-a-violation).
 
 ## Data dictionary
 
@@ -301,7 +301,7 @@ WHERE
 
 ### Get information about OATH hearings associated with a violation
 
-In `ecb_violations` each violation is uniquly identified by `ecbviolationnumber`, and this number can be used to check the status of the violation in the <a href="https://github.com/nycdb/nycdb/wiki/Dataset:-OATH-Hearings">OATH Hearings Division Case Status</a> dataset, where the same field is called `ticketnumber`. 
+In `ecb_violations` each violation is uniquly identified by `ecbviolationnumber`, and this number can be used to check the status of the violation in the <a href="https://github.com/nycdb/nycdb/wiki/Dataset:-OATH-Hearings">OATH Hearings</a> dataset, where the same field is called `ticketnumber`. 
 
 Unfortuntately, right now the format of these two columns is not the same so you can to slightly alter the formatting of `ecbviolationnumber` for the join to work.
 
