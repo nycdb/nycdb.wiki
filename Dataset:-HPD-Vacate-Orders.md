@@ -96,17 +96,17 @@ You can download the [data dictionary XLSX](https://data.cityofnewyork.us/api/vi
 	<tr>
 	<td>communityboard</td>
 	<td>integer</td>
-	<td>The Community Board field indicates the New York City Community District where the building is located.</td>
+	<td>The New York City Community District where the building is located</td>
 	</tr>
 	<tr>
 	<td>councildistrict</td>
 	<td>integer</td>
-	<td>The Council District field indicates the New York City Council District where the building is located.</td>
+	<td>The New York City Council District where the building is located</td>
 	</tr>
 	<tr>
 	<td>censustract</td>
 	<td>text</td>
-	<td>The Census Tract field indicates the U.S. Census Tract where the building is located.</td>
+	<td>The U.S. Census Tract where the building is located</td>
 	</tr>
 	<tr>
 	<td>bin</td>
@@ -121,7 +121,7 @@ You can download the [data dictionary XLSX](https://data.cityofnewyork.us/api/vi
 	<tr>
 	<td>nta</td>
 	<td>text</td>
-	<td>The name of the Neighborhood Tabulation Area (NTA) associated with the provided entity location.</td>
+	<td>The name of the Neighborhood Tabulation Area (NTA) associated with the provided entity location</td>
 	</tr>
  </tbody></table>
 </details>
