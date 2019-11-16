@@ -14,7 +14,7 @@ You have a few options to connect to the communal instance of NYCDB hosted by th
 
 3. You will probably want to click the funky stack-of-pancakes icon to open the handy schema sidebar, as this will make it easier to explore NYCDB:
 
-    > <a href="../sqlpad-schema-pane.png" target="_blank"><img src="../sqlpad-schema-pane.png" width="320"></a>
+    > <a href="./sqlpad-schema-pane.png" target="_blank"><img src="./sqlpad-schema-pane.png" width="320"></a>
 
 ### Using your own SQL client
 
