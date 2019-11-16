@@ -14,13 +14,27 @@ You have a few options to connect to the communal instance of NYCDB hosted by th
 
 3. You will probably want to click the funky stack-of-pancakes icon to open the handy schema sidebar, as this will make it easier to explore NYCDB:
 
-    > <a href="./sqlpad-schema-pane.png" target="_blank"><img src="./sqlpad-schema-pane.png" width="320"></a>
+    > <a href="https://raw.githubusercontent.com/wiki/nycdb/nycdb/sqlpad-schema-pane.png"><img src="https://raw.githubusercontent.com/wiki/nycdb/nycdb/sqlpad-schema-pane.png" width="640"></a>
 
 ### Using your own SQL client
 
 1. Choose an SQL client for your operating system. If you're on OS X, a good choice is [Postico](https://eggerapps.at/postico/).  Otherwise, you may want to consider [DBeaver](https://dbeaver.io/).
 
 2. Configure the SQL client to connect to NYCDB using our [communal NYCDB credentials][].
+
+## Your first query
+
+One of the key data types in NYC's open data ecosystem is the BBL, or "Borough-Block-Lot" number. Every building in NYC is on a tax lot that has a ten-digit BBL associated with it.
+
+Find the BBL for a building you care about on [Who Owns What](https://whoownswhat.justfix.nyc/) by entering an address, dragging your mouse across the BBL, and copying it to your clipboard:
+
+> <img src="https://raw.githubusercontent.com/wiki/nycdb/nycdb/wow-bbl-highlight.png">
+
+Now that you have a BBL, you can get all kinds of information about it from NYCDB. For example, if the building has HPD violations associated with it, you can learn more about them with the following SQL query:
+
+```sql
+select * from hpd_violations where bbl = '3012380016';
+```
 
 ## Exploring datasets
 
