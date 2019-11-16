@@ -24,7 +24,7 @@ You have a few options to connect to the communal instance of NYCDB hosted by th
 
 ## Your first query
 
-One of the key data types in NYC's open data ecosystem is the BBL, or "Borough-Block-Lot" number. Every building in NYC is on a tax lot that has a ten-digit BBL associated with it.
+One of the key data types in NYC's open data ecosystem is the BBL, or [Borough-Block-Lot](https://github.com/nycdb/nycdb/wiki/Glossary#borough-block-lot-bbl) number. Every building in NYC is on a tax lot that has a ten-digit BBL associated with it.
 
 Find the BBL for a building you care about on [Who Owns What](https://whoownswhat.justfix.nyc/) by entering an address, dragging your mouse across the BBL, and copying it to your clipboard:
 
