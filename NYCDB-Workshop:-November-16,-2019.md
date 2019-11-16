@@ -44,6 +44,10 @@ Visit the per-dataset wiki pages on the right side of this page for more informa
 
 1. On average, how long does it take for HDP Violations to be issued after inspection?
 
+2. What building in a certain zip code has the highest number of HPD Complaints?
+
+3. Which buildings in NYC have received 421a exemption? 
+
 ## Learning more SQL
 
 A nice place to learn more SQL, which offers interactive exercises, is [PostgreSQL Exercises](https://pgexercises.com/).
