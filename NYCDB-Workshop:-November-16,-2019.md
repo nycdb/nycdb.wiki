@@ -40,6 +40,10 @@ select * from hpd_violations where bbl = '3012380016';
 
 Visit the per-dataset wiki pages on the right side of this page for more information on individual datasets.
 
+## NYCDB Query Challenges
+
+1. On average, how long does it take for HDP Violations to be issued after inspection?
+
 ## Learning more SQL
 
 A nice place to learn more SQL, which offers interactive exercises, is [PostgreSQL Exercises](https://pgexercises.com/).
