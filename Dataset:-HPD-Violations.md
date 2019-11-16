@@ -222,7 +222,7 @@ You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/vie
  <tr>
  <td>nta</td>
  <td>text</td>
- <td>The name of the Neighborhood Tabulation Area (NTA) associated with the provided entity location</td>
+ <td>The name of the Neighborhood Tabulation Area (NTA) associated with the provided entity location. Neighborhood Tabulation Areas or NTAs, are aggregations of census tracts that are subsets of New York City's 55 Public Use Microdata Areas (PUMAs). Primarily due to these constraints, NTA boundaries and their associated names may not definitively represent neighborhoods. For more info, consult <a href="https://www1.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/census2010/ntas.pdf">this map</a> of all NTAs in NYC.</td>
  </tr>
  </tbody></table>
 </details>
