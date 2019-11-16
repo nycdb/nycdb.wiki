@@ -40,4 +40,8 @@ select * from hpd_violations where bbl = '3012380016';
 
 Visit the per-dataset wiki pages on the right side of this page for more information on individual datasets.
 
+## Learning more SQL
+
+A nice place to learn more SQL, which offers interactive exercises, is [PostgreSQL Exercises](https://pgexercises.com/).
+
 [communal NYCDB credentials]: https://app.slack.com/docs/T473GJ738/FM87GL3UM
