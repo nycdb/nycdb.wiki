@@ -10,7 +10,7 @@ You have a few options to connect to the communal instance of NYCDB hosted by th
 
 1. Visit https://sqlpad.justfix.nyc/.  (Make sure you remember the `https`, as `http` doesn't work at the time of this writing!)
 
-2. The login credentials are similar to the [communal NYCDB credentials][], but add `@housingdatanyc.org` to the username so it looks like an email address.
+2. The login credentials can be found in the [communal NYCDB credentials][] (requires HDC Slack access).
 
 3. You will probably want to click the funky stack-of-pancakes icon to open the handy schema sidebar, as this will make it easier to explore NYCDB:
 
@@ -20,7 +20,7 @@ You have a few options to connect to the communal instance of NYCDB hosted by th
 
 1. Choose an SQL client for your operating system. If you're on OS X, a good choice is [Postico](https://eggerapps.at/postico/).  Otherwise, you may want to consider [DBeaver](https://dbeaver.io/).
 
-2. Configure the SQL client to connect to NYCDB using our [communal NYCDB credentials][].
+2. Configure the SQL client to connect to NYCDB using our [communal NYCDB credentials][] (requires HDC Slack access).
 
 ## Your first query
 
