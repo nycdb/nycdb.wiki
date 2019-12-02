@@ -14,9 +14,18 @@ A combination of three numeric codes--a 1-digit borough number, a block number (
 
 BBLs have been around since the nineteenth century, and as such are fairly prevalent in NYC's open data landscape.
 
+It should be noted, however, that a single BBL can contain more than one building: for example, the vast majority of Roosevelt Island is contained in one BBL, as is the entirety of Stuyvesant Town. And sometimes it can only represent part of a building, such as a condominium. For more details, see Jonathan Pichot's excellent NYC School of Open Data 2019 presentation [A Survey of Unique Identifiers in NYC Open Data][pichot-talk] ([Slides][pichot-slides]).
+
 ## Building Identification Number (BIN)
 
 A unique 7-digit number assigned to every known building by the Department of City Planning (DCP), the first digit of which is the borough code. BINs allow city agencies to process and match building-related data easily and in a consistent manner.
+
+Created in the 1990s, BINs are a relatively new identifier, and as such they're not as prevalent in NYC's open data landscape as BBLs.
+
+For an excellent comparison of BINs and BBLs, see Jonathan Pichot's excellent NYC School of Open Data 2019 presentation [A Survey of Unique Identifiers in NYC Open Data][pichot-talk] ([Slides][pichot-slides]).
+
+[pichot-talk]: https://www.youtube.com/watch?v=Dhuc4fdIBqc
+[pichot-slides]: https://speakerdeck.com/pichot/survey-of-unique-ids-in-nyc-open-data-joins-sorrows-and-surprises
 
 ## City Council District
 
