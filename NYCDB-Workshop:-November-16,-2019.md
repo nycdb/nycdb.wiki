@@ -46,7 +46,9 @@ Visit the per-dataset wiki pages on the right side of this page for more informa
 
 2. What building in a certain zip code has the highest number of HPD Complaints?
 
-3. Which buildings in NYC have received 421a exemption? 
+3. Which buildings in NYC have received 421a exemption?
+
+4. Can you solve this [Data Treasure Hunt (PDF)](https://raw.githubusercontent.com/wiki/nycdb/nycdb/Data-Treasure-Hunt.pdf)?
 
 ## Learning more SQL
 
