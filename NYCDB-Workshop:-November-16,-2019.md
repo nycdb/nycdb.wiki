@@ -54,4 +54,6 @@ Visit the per-dataset wiki pages on the right side of this page for more informa
 
 A nice place to learn more SQL, which offers interactive exercises, is [PostgreSQL Exercises](https://pgexercises.com/).
 
+Another option is the Knight Lab's [SQL Murder Mystery](https://mystery.knightlab.com/).
+
 [communal NYCDB credentials]: https://app.slack.com/docs/T473GJ738/FM87GL3UM
