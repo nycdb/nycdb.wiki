@@ -37,7 +37,8 @@ This dataset has the following tables:
 
 Following are some useful SQL queries related to the dataset.
 
-### Getting all residential eviction data in history (remember, the data contains both residential AND commercial evictions)
+### Getting all residential eviction data in history 
+#### remember, the full dataset contains both residential AND commercial evictions
 
 ```sql
 SELECT *
