@@ -8,7 +8,7 @@ nycdb --load dof_exemptions
 ```
 ## Provenance
 
-The dataset comes from the NYC open data portal's [Property Exemption Detail](https://data.cityofnewyork.us/City-Government/Property-Exemption-Detail/muvi-b6kx) and [Exemption Classification Codes](https://data.cityofnewyork.us/City-Government/Exemption-Classification-Codes/myn9-hwsy) datasets.
+The dataset comes from the NYC open data portal's [Property Exemption Detail](https://data.cityofnewyork.us/City-Government/Property-Exemption-Detail/muvi-b6kx) and [Exemption Classification Codes](https://data.cityofnewyork.us/City-Government/Exemption-Classification-Codes/myn9-hwsy) datasets. According to the open data portal, "the Department of Finance administers a number of benefits for property owners in the form of exemptions and abatements. Exemptions lower the amount of tax one owes by reducing the property's assessed value. This data contains exemption information for Government, Not-for-Profit and Commercial Exemptions."
 
 ## Data dictionary
 
