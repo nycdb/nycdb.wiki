@@ -34,7 +34,8 @@ WHERE development !~* 'POLICE SERVICE AREA'
 GROUP BU development
 ```
 
-### Grab the name of the development for every bbl that NYCHA owns (note that some bbls are part of multiple developments): 
+### Grab the name of the development for every bbl that NYCHA owns 
+Note that some bbls are part of multiple developments
 
 ```sql
 SELECT 
