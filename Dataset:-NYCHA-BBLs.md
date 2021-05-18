@@ -2,7 +2,10 @@
 
 The `nycha_bbls` dataset can be added to NYCDB by running:
 
-> nycdb --load nycha_bbls
+```
+nycdb --download nycha_bbls
+nycdb --load nycha_bbls
+```
 
 ## Provenance
 
