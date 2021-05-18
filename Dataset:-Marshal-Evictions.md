@@ -2,7 +2,10 @@
 
 The `marshal_evictions` dataset can be added to NYCDB by running:
 
-> nycdb --load marshal_evictions
+```
+nycdb --download marshal_evictions
+nycdb --load marshal_evictions
+```
 
 ## Provenance
 
