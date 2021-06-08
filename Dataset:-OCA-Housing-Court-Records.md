@@ -11,7 +11,7 @@ nycdb --load oca
 
 The dataset comes from the _Customized Statewide Landlord and Tenant Data Extract (without personally identifying information)_ compiled from information collected in the New York State Office of Court Administration’s (OCA) Universal Case Management System for Local Civil Courts (UCMS-LC).
 
-The original raw data is provided as XML documents and used a nested structure. To make the data more suitable for analysis and allow it to be incorporated into NYCDB it needs to be parsed into a collection of tables. This parsing is done in a [separate project](https://github.com/austensen/oca), where you can learn more that process and access [CSV files](https://github.com/austensen/oca#csv-files) and the various [documentation files](https://github.com/austensen/oca/tree/master/docs). Not all municipalities use the Universal Case Management System, and the lists cities that are included and the towns/villages that are not included are detailed the documentation files linked above. 
+The original raw data is provided as XML documents and used a nested structure. To make the data more suitable for analysis and allow it to be incorporated into NYCDB it needs to be parsed into a collection of tables. This parsing is done in a [separate project](https://github.com/housing-data-coalition/oca), where you can learn more that process and access [CSV files](https://github.com/housing-data-coalition/oca#csv-files) and the various [documentation files](https://github.com/housing-data-coalition/oca/tree/master/docs). Not all municipalities use the Universal Case Management System, and the lists cities that are included and the towns/villages that are not included are detailed the documentation files linked above. 
 
 This dataset is updated on a weekly basis (every Tuesday) with new cases added, more information added to existing cases, and occasionally cases removed when records are sealed.
 
@@ -20,7 +20,7 @@ This dataset is updated on a weekly basis (every Tuesday) with new cases added, 
 
 ## Tables
 
-![database-diagram](https://raw.githubusercontent.com/austensen/oca/master/docs/oca-db-diagram.png)
+![database-diagram](https://raw.githubusercontent.com/housing-data-coalition/oca/master/docs/oca-db-diagram.png)
 
 #### `oca_index`
 >Basic information about each case. (One row for each case)
