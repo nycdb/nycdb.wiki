@@ -58,7 +58,7 @@ This dataset is updated on a weekly basis (every Tuesday) with new cases added, 
 
 ## Data dictionary
 
-This [Google Sheet data dictionary](https://docs.google.com/spreadsheets/d/1ccFFxP9dcTdDx0DqCrum8k6tsrhGv5lLbycVp5YsvS4) provides details on all the tables and columns, and a catalog of possible values for some important columns. In addition to the column name and data type, there is a description field that provides any official documentation that is available, and a notes field where we will be crowd-sourcing any helpful insights whether from experience working with the data or knowledge of the court system and practices. Please leave any suggestions for edits as comments on the cell and we will integrate these into the document.
+This [Google Sheet data dictionary](https://docs.google.com/spreadsheets/d/1GMDomQr8gEave6uLpLby9gQU0oMoGRL39kQdNbBJEqE) provides details on all the tables and columns, and a catalog of possible values for some important columns. In addition to the column name and data type, there is a description field that provides any official documentation that is available, and a notes field where we will be crowd-sourcing any helpful insights whether from experience working with the data or knowledge of the court system and practices. Please leave any suggestions for edits as comments on the cell and we will integrate these into the document.
 
 
 ## Example queries
