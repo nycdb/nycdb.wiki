@@ -7,12 +7,13 @@ The `my_funky_dataset` dataset can be added to NYCDB by running:
 
 ## Provenance
 
-The dataset comes from the NYC open data portal:
+The dataset comes from the NYC Open Data portal:
 
 * [Funky Data](https://data.cityofnewyork.us/City-Government/Facilities-Database/ji82-xba5)
-	> Contains information about funky stuff.
+	> Description of dataset from source.
 
-> Description of the department that publishes the data, how often it is updated, and other details of note about the dataset.
+## Context
+Description of the department that publishes the data, how often it is updated, and other details of note about the dataset. Also include background on the relevant program, policy, etc.
 
 ## Data dictionary
 
@@ -71,3 +72,9 @@ The `my_funky_dataset` table has information on funky type classes such as 'a', 
 ```sql
 SELECT * FROM my_funky_dataset WHERE funky_type_class = 'c';
 ```
+
+## Known Issues and Data Pitfalls
+
+* Missing fields
+* Needs to be sanitized
+
