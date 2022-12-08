@@ -16,10 +16,10 @@ The dataset comes from the NYC open data portal:
 
 ## Data dictionary
 
-You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/ji82-xba5/files/674586d5-c204-47d8-8963-fe207a295571?download=true&filename=Facilities%20Database%20Docs%202016_02_24.pdf). However, its terminology is a bit arcane, so here is a more human-readable explanation of some of the most important fields:
+You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/ji82-xba5/files/674586d5-c204-47d8-8963-fe207a295571?download=true&filename=Facilities%20Database%20Docs%202016_02_24.pdf) for each table.
 
 <details>
- <summary>Click to Expand the <code>hpd_complaints</code> Data Dictionary</summary>
+ <summary>Click to Expand the <code>my_funky_dataset</code> Data Dictionary</summary>
  <table class="table table-bordered table-hover table-condensed">
  <thead><tr><th title="Field #1">column_name</th>
  <th title="Field #2">data_type</th>
