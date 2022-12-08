@@ -7,9 +7,10 @@ The `my_funky_dataset` dataset can be added to NYCDB by running:
 
 ## Provenance
 
-The dataset comes from the NYC open data portal's 
-*[_Funky Data_](https://data.cityofnewyork.us/City-Government/Facilities-Database/ji82-xba5) dataset.
-	> Contains information about _funky stuff_.
+The dataset comes from the NYC open data portal:
+
+* [Funky Data](https://data.cityofnewyork.us/City-Government/Facilities-Database/ji82-xba5)
+	> Contains information about funky stuff.
 
 > Description of the department that publishes the data, how often it is updated, and other details of note about the dataset.
 
@@ -53,27 +54,19 @@ You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/vie
  </tbody></table>
 </details>
 
-We also add a few columns ourselves:
-
-* `bbl` is the 10-digit padded [Borough Block Lot (BBL)](https://github.com/nycdb/nycdb/wiki/Glossary#borough-block-lot-bbl) number for the record.
-
 ## Tables
 
 This dataset has the following tables:
 
 * `my_funky_dataset` is the only table in this dataset and contains all the Funky things.
 
-## SQL functions
-
-This dataset also adds some SQL functions to the database, located in [`sql/my_funky_dataset/functions.sql`](https://github.com/nycdb/nycdb/blob/master/src/nycdb/sql/hpd_registrations/functions.sql):
-
-* `get_assoc_addrs_by_bbl(addr)` takes an address and finds all associated addresses. See 
-
 ## Example queries
 
 Following are some useful SQL queries related to the dataset.
 
 ### Obtaining all Class C Funky Things
+
+The `my_funky_dataset` table has information on funky type classes such as 'a', 'b', and 'c'.
 
 ```sql
 SELECT * FROM my_funky_dataset WHERE funky_type_class = 'c';
