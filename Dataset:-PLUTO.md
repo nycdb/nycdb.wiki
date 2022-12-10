@@ -2,8 +2,8 @@
 
 The `my_funky_dataset` dataset can be added to NYCDB by running:
 
-> nycdb --download my_funky_dataset
-> nycdb --load my_funky_dataset
+> nycdb --download pluto_22v1
+> nycdb --load pluto_22v1
 
 ## Provenance
 
