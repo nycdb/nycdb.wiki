@@ -385,3 +385,26 @@ WHERE novdescription ~ '27-20(2[8-9]|3[0-3])' -- heat violations
   AND novissueddate between '2018-10-01' and '2019-05-31' -- "heat season"
   AND violationstatus = 'Open'
 ```
+WIP- How often do hpd problems from complaints turn into violations? Trying to get the rate here, this query is still a work in progress - joining hpd_violations with hpd_complaints with hpd_complaints_problems here. Help is appreciated!
+
+```sql
+WITH pr AS(
+    SELECT bbl, COUNT(problemid) as problems
+    FROM hpd_complaint_problems as hcp
+    INNER JOIN hpd_complaints as hc
+    ON hcp.complaintid = hc.complaintid
+    GROUP BY hc.bbl
+    LIMIT 100
+),
+
+vi AS (
+    SELECT bbl, COUNT(violationid) as violations
+    FROM hpd_violations as v
+    GROUP BY v.bbl
+    LIMIT 100
+)
+
+SELECT pr.bbl,violations, problems, CAST(violations/problems AS FLOAT)AS violation_rate
+FROM pr
+INNER JOIN vi ON pr.bbl = vi.bbl;
+```
