@@ -516,9 +516,9 @@ SELECT percentchange FROM rentstab_summary WHERE ucbbl = '2026080032';
 
 This query will join together building level data from three tables before aggregating the information at the borough level. 
 
-This query joins together the `rentstab` table and the `rentstab_v2` table in order to get the number of rent stabilized units for each building each year from 2007 to 2020. 
+The subquery `stabilized_units` joins together the `rentstab` table and the `rentstab_v2` table in order to get the number of rent stabilized units for each building in 2010 `uc2010` and 2020 `uc2020`. 
 
-This data is joined to the `pluto_latest` dataset using `bbl` in order to get information on the total number of residential units `unitsres` in each building as well as the `borough` for each building. 
+Then this rent data is joined to the `pluto_latest` dataset using `bbl` in order to get information on the total number of residential units `unitsres` in each building as well as the `borough` for each building. 
 
 The data is then grouped by `borough` to get total number of residential units `sum(unitsres)`, and the total number of rent stabilized units in 2010 `sum(uc2010)` and 2020 `sum(uc2020)` for each borough. 
 
@@ -528,9 +528,9 @@ SELECT borough, sum(unitsres) total_res_units,
 
      FROM public.pluto_latest p
      LEFT JOIN 
-           (SELECT ucbbl, uc2007, uc2008, uc2009, uc2010, uc2011, uc2012, uc2013, uc2014, uc2015, uc2016, uc2017, 
-                   uc2018, uc2019, uc2020
-            FROM public.rentstab OUTSIDE JOIN public.rentstab_v2 using(ucbbl)) as stabilized_units 
+           (SELECT ucbbl, uc2010, uc2020
+            FROM public.rentstab 
+            OUTSIDE JOIN public.rentstab_v2 using(ucbbl)) as stabilized_units 
 
      ON p.bbl = stabilized_units.ucbbl
      
