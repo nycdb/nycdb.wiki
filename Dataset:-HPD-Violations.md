@@ -408,7 +408,7 @@ SELECT pr.bbl,violations, problems, CAST(violations/problems AS FLOAT)AS violati
 FROM pr
 INNER JOIN vi ON pr.bbl = vi.bbl;
 ```
-How many open violations involving “IMMEDIATELY HAZARDOUS” violations were issued since 2022 in a given community board?
+### How many open violations involving “IMMEDIATELY HAZARDOUS” violations were issued since 2022 in a given community board?
 
 ```sql
 
