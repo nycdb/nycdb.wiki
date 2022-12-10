@@ -11,9 +11,9 @@ The dataset comes from the NYC Open Data portal:
 
 * [PLUTO](https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks)
 	> The Primary Land Use Tax Lot Output (PLUTO™) data file contains extensive land use and geographic data at the tax lot level in a comma-delimited file. The PLUTO tax lot data files contain over seventy data fields derived from data files maintained by the Department of City Planning (DCP), Department of Finance (DOF), Department of Citywide Administrative Services (DCAS), and Landmarks Preservation Commission (LPC). DCP has created additional fields based on data obtained from one or more of the major data sources. PLUTO data files contain three basic types of data:
-- Tax Lot Characteristics;
-- Building Characteristics; and
-- Geographic/Political/Administrative Districts.
+> - Tax Lot Characteristics;
+> - Building Characteristics; and
+> - Geographic/Political/Administrative Districts.
 
 ## Context
 Description of the department that publishes the data, how often it is updated, and other details of note about the dataset. Also include background on the relevant program, policy, etc.
