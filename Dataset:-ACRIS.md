@@ -1,19 +1,22 @@
-# my_funky_dataset
+# ACRIS
 
-The `my_funky_dataset` dataset can be added to NYCDB by running:
+The `acris` dataset can be added to NYCDB by running:
 
-> nycdb --download my_funky_dataset
-> nycdb --load my_funky_dataset
+> nycdb --download acris
+> nycdb --load acris
 
 ## Provenance
 
-The dataset comes from the NYC Open Data portal:
-
-* [Funky Data](https://data.cityofnewyork.us/City-Government/Facilities-Database/ji82-xba5)
-	> Description of dataset from source.
+The ACRIS dataset includes many tables, and they are all published by the Department of Finance on [open data](https://data.cityofnewyork.us/browse?q=ACRIS+-+&sortBy=relevance&tags=acris+land+records). 
 
 ## Context
-Description of the department that publishes the data, how often it is updated, and other details of note about the dataset. Also include background on the relevant program, policy, etc.
+
+ACRIS, or the Automated City Register Information System, is NYC's property records database for the four boroughs of Manhattan, Queens, Bronx, and Brooklyn - **NOT Staten Island** ([they have their own database](http://hosted.uslandrecords.com/cgibin/homepage?County=8007)).
+
+ACRIS has two types of document "classes":
+**Real Property Records**:- _or documents that are associated to the property itself_. This includes Deeds and Other Conveyances, Mortgages & Instruments and Other Documents classes in ACRIS. 
+
+**Personal Property Records**:- _or  documents that follow an individual_, though it does impact the real property. This includes UCC and Federal Liens class in ACRIS. 
 
 ## Data dictionary
 
