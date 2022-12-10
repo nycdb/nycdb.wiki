@@ -36,39 +36,460 @@ You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/vie
 To create the table here the best way is to use Google Sheets (or similar) to fill out all the information, then export to a CSV file, and use this tool to [convert a CSV to an HTML table](https://www.convertcsv.com/csv-to-html.htm). Then you can paste that HTML code into this template replacing everything between the `<summary> ... </summary>` tags. 
 
 <details>
- <summary>Click to Expand the <code>rentstab</code> Data Dictionary</summary>
- <table class="table table-bordered table-hover table-condensed">
- <thead><tr><th title="Field #1">column_name</th>
- <th title="Field #2">data_type</th>
- <th title="Field #3">description</th>
- </tr></thead>
- <tbody>
- <tr>
- <td>boroughid</td>
- <td>integer</td>
- <td>Borough code (1 = Manhattan, 2 = Bronx, 3 = Brooklyn, 4 = Queens, 5 = Staten Island)</td>
- </tr>
- <tr>
- <td>borough</td>
- <td>text</td>
- <td>Borough name</td>
- </tr>
- <tr>
- <td>block</td>
- <td>integer</td>
- <td>Number assigned by DoF identifying the Tax block the lot is on</td>
- </tr>
- <tr>
- <td>lot</td>
- <td>integer</td>
- <td>Unique number assigned by DoF within a Block identifying a lot</td>
- </tr>
- <tr>
- <td>bbl</td>
- <td>char(10)</td>
- <td>A combination of three numeric codes--a 1-digit borough number, a block number (up to 5 digits) and a lot number (up to 4 digits)--designated and modified by the Department of Finance (DOF). BBLs are used by various city agencies to identify real estate for taxes, zoning, construction, and other purposes.</td>
- </tr>
- </tbody></table>
+<summary>Click here for `rentstab` data dictionary</summary>
+<table class="table table-bordered table-hover table-condensed">
+<thead><tr><th title="Field #1">column_name</th>
+<th title="Field #2">data_type</th>
+<th title="Field #3">description</th>
+</tr></thead>
+<tbody><tr>
+<td>borough</td>
+<td> text</td>
+<td> </td>
+</tr>
+<tr>
+<td>ucbbl</td>
+<td> char(10)</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2007</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2007</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2007</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2007</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2008</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2008</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2008</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2008</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2009</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2009</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2009</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2009</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2010</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2010</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2010</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2010</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2011</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2011</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2011</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2011</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2012</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2012</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2012</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2012</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2013</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2013</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2013</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2013</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2014</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2014</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2014</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2014</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2015</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2015</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2015</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2015</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2016</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2016</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2016</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2016</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>uc2017</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>est2017</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>dhcr2017</td>
+<td> boolean</td>
+<td> </td>
+</tr>
+<tr>
+<td>abat2017</td>
+<td> text[]</td>
+<td> </td>
+</tr>
+<tr>
+<td>cd</td>
+<td> smallint</td>
+<td> </td>
+</tr>
+<tr>
+<td>ct2010</td>
+<td> text</td>
+<td> </td>
+</tr>
+<tr>
+<td>cb2010</td>
+<td> text</td>
+<td> </td>
+</tr>
+<tr>
+<td>council</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>zipcode</td>
+<td> char(5)</td>
+<td> </td>
+</tr>
+<tr>
+<td>address</td>
+<td> text</td>
+<td> </td>
+</tr>
+<tr>
+<td>ownername</td>
+<td> text</td>
+<td> </td>
+</tr>
+<tr>
+<td>numbldgs</td>
+<td> smallint</td>
+<td> </td>
+</tr>
+<tr>
+<td>numfloors</td>
+<td> numeric</td>
+<td> </td>
+</tr>
+<tr>
+<td>unitsres</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>unitstotal</td>
+<td> integer</td>
+<td> </td>
+</tr>
+<tr>
+<td>yearbuilt</td>
+<td> smallint</td>
+<td> </td>
+</tr>
+<tr>
+<td>condono</td>
+<td> smallint</td>
+<td> </td>
+</tr>
+<tr>
+<td>lon</td>
+<td> numeric</td>
+<td> </td>
+</tr>
+<tr>
+<td>lat</td>
+<td> numeric</td>
+<td> </td>
+</tr>
+</tbody></table>
+</details>
+
+<details>
+<summary>Click here for `rentstab_summary` data dictionary</summary>
+<table class="table table-bordered table-hover table-condensed">
+<thead><tr><th title="Field #1">ucbbl</th>
+<th title="Field #2">char(10)</th>
+</tr></thead>
+<tbody><tr>
+<td>unitstotal</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>unitsstab2007</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>unitsstab2017</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>diff</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>percentchange</td>
+<td> numeric</td>
+</tr>
+<tr>
+<td>j51</td>
+<td> text</td>
+</tr>
+<tr>
+<td>a421</td>
+<td> text</td>
+</tr>
+<tr>
+<td>scrie</td>
+<td> text</td>
+</tr>
+<tr>
+<td>drie</td>
+<td> text</td>
+</tr>
+<tr>
+<td>c420</td>
+<td> text</td>
+</tr>
+<tr>
+<td>cd</td>
+<td> smallint</td>
+</tr>
+<tr>
+<td>ct2010</td>
+<td> text</td>
+</tr>
+<tr>
+<td>cb2010</td>
+<td> text</td>
+</tr>
+<tr>
+<td>council</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>zipcode</td>
+<td> char(5)</td>
+</tr>
+<tr>
+<td>address</td>
+<td> text</td>
+</tr>
+<tr>
+<td>ownername</td>
+<td> text</td>
+</tr>
+<tr>
+<td>numbldgs</td>
+<td> smallint</td>
+</tr>
+<tr>
+<td>numfloors</td>
+<td> numeric</td>
+</tr>
+<tr>
+<td>unitsres</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>unitstotalpluto</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>yearbuilt</td>
+<td> smallint</td>
+</tr>
+<tr>
+<td>condono</td>
+<td> smallint</td>
+</tr>
+<tr>
+<td>lon</td>
+<td> numeric</td>
+</tr>
+<tr>
+<td>lat</td>
+<td> numeric</td>
+</tr>
+</tbody></table>
+</details>
+
+<details>
+<summary>Click here for `rentstab_v2` data dictionary</summary>
+<table class="table table-bordered table-hover table-condensed">
+<thead><tr><th title="Field #1">ucbbl</th>
+<th title="Field #2">char(10)</th>
+</tr></thead>
+<tbody><tr>
+<td>uc2018</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>pdfsoa2018</td>
+<td> text</td>
+</tr>
+<tr>
+<td>uc2019</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>pdfsoa2019</td>
+<td> text</td>
+</tr>
+<tr>
+<td>uc2020</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>pdfsoa2020</td>
+<td> text</td>
+</tr>
+</tbody></table>
 </details>
 
 ## Tables
