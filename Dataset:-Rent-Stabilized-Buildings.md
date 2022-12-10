@@ -7,8 +7,10 @@ There are 3 kinds of rent stablization datasets available:
 
 The `rentstab` dataset can be added to NYCDB by running:
 
+```
 > nycdb --download rentstab
 > nycdb --load rentstab
+```
 
 Replace `rentstab` with any of the above listed datasets to add to the database.
 
