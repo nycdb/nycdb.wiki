@@ -35,7 +35,7 @@ are:
 
 ## Data dictionary
 
-You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/ji82-xba5/files/674586d5-c204-47d8-8963-fe207a295571?download=true&filename=Facilities%20Database%20Docs%202016_02_24.pdf) for each table.
+You can download the [data dictionary PDF](https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/nyc_pluto_22v3_csv.zip).
 
 To create the table here the best way is to use Google Sheets (or similar) to fill out all the information, then export to a CSV file, and use this tool to [convert a CSV to an HTML table](https://www.convertcsv.com/csv-to-html.htm). Then you can paste that HTML code into this template replacing everything between the `<summary> ... </summary>` tags. 
 
