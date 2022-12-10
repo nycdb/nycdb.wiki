@@ -63,7 +63,7 @@ This [Google Sheet data dictionary](https://docs.google.com/spreadsheets/d/1GMDo
 
 ## Example queries
 
-# How many evictions were filed in each month since 2019
+### How many evictions were filed in each month since 2019
 
 ```sql
 SELECT 
@@ -74,4 +74,43 @@ FROM oca_index
 WHERE fileddate >= MAKE_DATE(2019,1,1)
 GROUP BY
     filed_year, filed_month
+```
+### When eviction-oriented cases (holdover and nonpayment cases) come up in NYC courts, what courts and case types involve the largest amounts due, and in what percentage of cases are back rent and other penalties sought?
+```sql
+
+WITH nyc_cases AS
+    (SELECT  oi.court, oc.causeofactiontype, oc.amount
+         FROM 
+		public.oca_index oi,
+		public.oca_causes oc
+
+	 WHERE
+		oi.indexnumberid = oc.indexnumberid 
+		AND oc.causeofactiontype in ('Holdover','Non-Payment')
+		AND oi.court in ('Bronx County Civil Court', 'Harlem Community Justice Center', 'Kings County Civil Court', 'New York County Civil Court', 'Queens County Civil Court', 'Redhook Community Justice Center', 'Richmond County Civil Court')
+    )
+	
+SELECT penalties_due.court, 
+       penalties_due.causeofactiontype, 
+       penalties_due.avg_amt_due, 
+       TO_CHAR((CAST(num_penalties AS FLOAT)/case_counts.case_count)*100, '99.9%') AS pct_penalties_due
+
+FROM
+    (SELECT court, 
+            causeofactiontype, 
+            TRUNC(avg(amount), 0) AS avg_amt_due,
+            COUNT(*) AS num_penalties 
+     FROM 
+            nyc_cases
+	    WHERE amount IS NOT NULL
+	    GROUP BY court, causeofactiontype) penalties_due,
+
+    (SELECT court, 
+            causeofactiontype, 
+            COUNT(*) as case_count
+	  	from nyc_cases
+	  	group by court, causeofactiontype) case_counts
+
+WHERE penalties_due.court = case_counts.court
+      AND penalties_due.causeofactiontype = case_counts.causeofactiontype
 ```
