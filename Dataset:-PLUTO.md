@@ -72,7 +72,13 @@ Following are some useful SQL queries related to the dataset.
 The `my_funky_dataset` table has information on funky type classes such as 'a', 'b', and 'c'.
 
 ```sql
-SELECT * FROM my_funky_dataset WHERE funky_type_class = 'c';
+SELECT 
+zonedist1, 
+ 	SUM(unitstotal) AS totalunits, 
+ 	SUM(unitsres) AS totalresunits
+FROM pluto_latest
+GROUP BY zonedist1
+ORDER BY totalunits DESC;
 ```
 
 ## Known Issues and Data Pitfalls
