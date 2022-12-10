@@ -514,18 +514,21 @@ SELECT percentchange FROM rentstab_summary WHERE ucbbl = '2026080032';
 
 ### Obtaining total residential units and total number of rent stabilized units in 2010 and 2020 for each borough 
 
-This query joins together the 'renstab' table and the 'rentstab_v2' table in order to get the number of rent stabilized units for each year from 2007 to 2020. It then joins to the 'pluto' dataset using 'bbl' in order to get information on the total number of residential units as well as the borough for each building. 
+This query joins together the `rentstab` table and the `rentstab_v2` table in order to get the number of rent stabilized units for each year from 2007 to 2020. It then joins to the `pluto_latest` dataset using `bbl` in order to get information on the total number of residential units as well as the borough for each building. 
 
 ```sql
-SELECT borough, sum(unitsres) total_res_units, sum(uc2010) stabilized_2010_tot, sum(uc2020) stabilized_2020_tot
+SELECT borough, sum(unitsres) total_res_units, 
+       sum(uc2010) stabilized_2010_tot, sum(uc2020) stabilized_2020_tot
 
-FROM public.pluto_latest p
-LEFT JOIN 
-(SELECT ucbbl, uc2007, uc2008, uc2009, uc2010, uc2011, uc2012, uc2013, uc2014, uc2015, uc2016, uc2017, uc2018, uc2019, uc2020
-FROM public.rentstab OUTSIDE JOIN public.rentstab_v2 using(ucbbl)) as stabilized_units 
+     FROM public.pluto_latest p
+     LEFT JOIN 
+           (SELECT ucbbl, uc2007, uc2008, uc2009, uc2010, uc2011, uc2012, uc2013, uc2014, uc2015, uc2016, uc2017, 
+                   uc2018, uc2019, uc2020
+            FROM public.rentstab OUTSIDE JOIN public.rentstab_v2 using(ucbbl)) as stabilized_units 
 
-ON p.bbl = stabilized_units.ucbbl
-GROUP BY borough;
+     ON p.bbl = stabilized_units.ucbbl
+     
+     GROUP BY borough;
 
 ```
 
