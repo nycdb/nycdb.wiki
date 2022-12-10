@@ -15,6 +15,22 @@ The dataset comes from the NYC Open Data portal:
 ## Context
 Description of the department that publishes the data, how often it is updated, and other details of note about the dataset. Also include background on the relevant program, policy, etc.
 
+|  SOURCE | DATE OF DATA  |
+|---|---|
+| Department of City Planning – E-Designations  | 11/09/22  |
+| Department of City Planning – Zoning Map Index  | 07/31/19  |
+| Department of City Planning – NYC City Owned and Leased Properties  |   |
+| Department of City Planning – NYC GIS Zoning Features  |   |
+| Department of City Planning – Political and Administrative Districts  |   |
+| Department of City Planning – Geosupport version 22B  |   |
+| Department of Finance – Digital Tax Map (DTM)   |   |
+| Department of Finance – Mass Appraisal System (CAMA)  |   |
+| Department of Finance – Property Tax System (PTS)  |   |
+| Landmarks Preservation Commission – Historic Districts  |   |
+| Landmarks Preservation Commission – Individual Landmarks  |   |
+| Department of Information Telecommunications and Technology – Building Footprint Centroids  |  |
+| Department of Parks and Recreation – GreenThumb Garden Info   |   |
+
 ## Data dictionary
 
 You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/ji82-xba5/files/674586d5-c204-47d8-8963-fe207a295571?download=true&filename=Facilities%20Database%20Docs%202016_02_24.pdf) for each table.
