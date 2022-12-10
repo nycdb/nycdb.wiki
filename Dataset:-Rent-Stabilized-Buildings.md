@@ -519,14 +519,14 @@ Then this rent data is joined to the `pluto_latest` dataset using `bbl` in order
 The data is then grouped by `borough` to get total number of residential units `sum(unitsres)`, and the total number of rent stabilized units in 2010 `sum(uc2010)` and 2020 `sum(uc2020)` for each borough. 
 
 ```sql
-SELECT borough, sum(unitsres) total_res_units, 
-       sum(uc2010) stabilized_2010_tot, sum(uc2020) stabilized_2020_tot
+SELECT borough, sum(unitsres) AS total_res_units, 
+       sum(uc2010) AS stabilized_2010_tot, sum(uc2020) AS stabilized_2020_tot
 
-     FROM public.pluto_latest p
+     FROM public.pluto_latest AS p
      LEFT JOIN 
            (SELECT ucbbl, uc2010, uc2020
             FROM public.rentstab 
-            OUTSIDE JOIN public.rentstab_v2 using(ucbbl)) as stabilized_units 
+            OUTSIDE JOIN public.rentstab_v2 using(ucbbl)) AS stabilized_units 
 
      ON p.bbl = stabilized_units.ucbbl
      
