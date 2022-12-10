@@ -2,8 +2,8 @@
 
 The `acris` dataset can be added to NYCDB by running:
 
-> nycdb --download acris
-> nycdb --load acris
+> `nycdb --download acris`  
+> `nycdb --load acris`
 
 ## Provenance
 
