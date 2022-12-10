@@ -2,8 +2,10 @@
 
 The `my_funky_dataset` dataset can be added to NYCDB by running:
 
+```
 > nycdb --download my_funky_dataset
 > nycdb --load my_funky_dataset
+```
 
 ## Provenance
 
