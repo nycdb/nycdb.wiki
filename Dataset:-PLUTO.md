@@ -10,26 +10,28 @@ The `my_funky_dataset` dataset can be added to NYCDB by running:
 The dataset comes from the NYC Open Data portal:
 
 * [PLUTO](https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks)
-	> The Primary Land Use Tax Lot Output (PLUTO™) data file contains extensive land use and geographic data at the tax lot level in a comma-delimited file. The PLUTO tax lot data files contain over seventy data fields derived from data files maintained by the Department of City Planning (DCP), Department of Finance (DOF), Department of Citywide Administrative Services (DCAS), and Landmarks Preservation Commission (LPC). DCP has created additional fields based on data obtained from one or more of the major data sources. PLUTO data files contain three basic types of data: 1) Tax Lot Characteristics; 2) Building Characteristics; and 3) Geographic/Political/Administrative Districts.
+	> The Primary Land Use Tax Lot Output (PLUTO) data file contains extensive land use and geographic data at the tax lot level in a comma-delimited file. The PLUTO tax lot data files contain over seventy data fields derived from data files maintained by the Department of City Planning (DCP), Department of Finance (DOF), Department of Citywide Administrative Services (DCAS), and Landmarks Preservation Commission (LPC). DCP has created additional fields based on data obtained from one or more of the major data sources. PLUTO data files contain three basic types of data: 1) Tax Lot Characteristics; 2) Building Characteristics; and 3) Geographic/Political/Administrative Districts.
 
 ## Context
-Description of the department that publishes the data, how often it is updated, and other details of note about the dataset. Also include background on the relevant program, policy, etc.
+The PLUTO data is updated monthly. Check the City Planning web site, www.nyc.gov/planning
+for update status. The date of the source data files and the base map used to create this version
+are:
 
 |  SOURCE | DATE OF DATA  |
 |---|---|
 | Department of City Planning – E-Designations  | 11/09/22  |
 | Department of City Planning – Zoning Map Index  | 07/31/19  |
-| Department of City Planning – NYC City Owned and Leased Properties  |   |
-| Department of City Planning – NYC GIS Zoning Features  |   |
-| Department of City Planning – Political and Administrative Districts  |   |
-| Department of City Planning – Geosupport version 22B  |   |
-| Department of Finance – Digital Tax Map (DTM)   |   |
-| Department of Finance – Mass Appraisal System (CAMA)  |   |
-| Department of Finance – Property Tax System (PTS)  |   |
-| Landmarks Preservation Commission – Historic Districts  |   |
-| Landmarks Preservation Commission – Individual Landmarks  |   |
-| Department of Information Telecommunications and Technology – Building Footprint Centroids  |  |
-| Department of Parks and Recreation – GreenThumb Garden Info   |   |
+| Department of City Planning – NYC City Owned and Leased Properties  | 06/30/22  |
+| Department of City Planning – NYC GIS Zoning Features  | 10/31/22  |
+| Department of City Planning – Political and Administrative Districts  | 08/30/22  |
+| Department of City Planning – Geosupport version 22B  | 08/30/22  |
+| Department of Finance – Digital Tax Map (DTM)   | 11/09/22  |
+| Department of Finance – Mass Appraisal System (CAMA)  | 09/27/22  |
+| Department of Finance – Property Tax System (PTS)  | 11/07/22  |
+| Landmarks Preservation Commission – Historic Districts  | 05/26/22  |
+| Landmarks Preservation Commission – Individual Landmarks  | 06/13/22  |
+| Department of Information Telecommunications and Technology – Building Footprint Centroids  | 11/07/22 |
+| Department of Parks and Recreation – GreenThumb Garden Info   | 11/01/22  |
 
 ## Data dictionary
 
