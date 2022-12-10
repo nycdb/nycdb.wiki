@@ -1,9 +1,9 @@
 # PLUTO
 
-The `my_funky_dataset` dataset can be added to NYCDB by running:
+The `pluto_lates` dataset can be added to NYCDB by running:
 
-> nycdb --download pluto_22v1
-> nycdb --load pluto_22v1
+> nycdb --download pluto_latest
+> nycdb --load pluto_latest
 
 ## Provenance
 
@@ -79,7 +79,7 @@ To create the table here the best way is to use Google Sheets (or similar) to fi
 
 This dataset has the following tables:
 
-* `my_funky_dataset` is the only table in this dataset and contains all the Funky things.
+* `pluto_latest` is the only table in this dataset.  Specific versions of PLUTO can be used by accessing their version number.  The versions of PLUTO available are: pluto_10v1, pluto_15v1, pluto_16v2, pluto_17v1, pluto_18v1, pluto_19v1, pluto_19v2, pluto_20v8, pluto_21v3, and pluto_22v1.
 
 ## Example queries
 
