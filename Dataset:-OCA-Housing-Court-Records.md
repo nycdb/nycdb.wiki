@@ -63,4 +63,15 @@ This [Google Sheet data dictionary](https://docs.google.com/spreadsheets/d/1GMDo
 
 ## Example queries
 
-(To be added)
+# How many evictions were filed in each month since 2019
+
+```sql
+SELECT 
+    EXTRACT(YEAR FROM fileddate) AS filed_year,
+    EXTRACT(MONTH FROM fileddate) AS filed_month,  
+    COUNT(DISTINCT indexnumberid)
+FROM oca_index
+WHERE fileddate >= MAKE_DATE(2019,1,1)
+GROUP BY
+    filed_year, filed_month
+```
