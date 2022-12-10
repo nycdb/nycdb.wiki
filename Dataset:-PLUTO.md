@@ -69,7 +69,16 @@ Following are some useful SQL queries related to the dataset.
 
 ### Obtaining all Class C Funky Things
 
-The `my_funky_dataset` table has information on funky type classes such as 'a', 'b', and 'c'.
+### How many total units and total residential units are there in each zoning code
+
+The `pluto_latest` table has information on lot zoning districts such as:
+`R1-1` - `R10H` Residential Districts
+`C1-6` - `C8-4` Commercial Districts
+`M1-1` – `M3-2` Manufacturing Districts
+`M1-1/R5` – `M1-6/R10` Mixed Manufacturing & Residential Districts
+`BPC` Battery Park City
+`PARK` Areas designated as `PARK`, `BALL FIELD`,
+`PLAYGROUND` and `PUBLIC SPACE` in NYC
 
 ```sql
 SELECT 
