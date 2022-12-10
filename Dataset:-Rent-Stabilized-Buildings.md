@@ -31,10 +31,6 @@ The information of interests here are the number or rent stablized units as well
 
 ## Data dictionary
 
-You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/ji82-xba5/files/674586d5-c204-47d8-8963-fe207a295571?download=true&filename=Facilities%20Database%20Docs%202016_02_24.pdf) for each table.
-
-To create the table here the best way is to use Google Sheets (or similar) to fill out all the information, then export to a CSV file, and use this tool to [convert a CSV to an HTML table](https://www.convertcsv.com/csv-to-html.htm). Then you can paste that HTML code into this template replacing everything between the `<summary> ... </summary>` tags. 
-
 <details>
 <summary>Click here for `rentstab` data dictionary</summary>
 <table class="table table-bordered table-hover table-condensed">
