@@ -1,4 +1,4 @@
-# my_funky_dataset
+# PLUTO
 
 The `my_funky_dataset` dataset can be added to NYCDB by running:
 
