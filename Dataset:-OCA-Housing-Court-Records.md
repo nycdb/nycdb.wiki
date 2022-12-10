@@ -111,6 +111,7 @@ FROM
 	  	from nyc_cases
 	  	group by court, causeofactiontype) case_counts
 
-WHERE penalties_due.court = case_counts.court
+WHERE 
+      penalties_due.court = case_counts.court
       AND penalties_due.causeofactiontype = case_counts.causeofactiontype
 ```
