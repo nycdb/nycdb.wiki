@@ -14,6 +14,7 @@ The ACRIS dataset includes many tables, and they are all published by the Depart
 ACRIS, or the Automated City Register Information System, is NYC's property records database for the four boroughs of Manhattan, Queens, Bronx, and Brooklyn - **NOT Staten Island** ([they have their own database](http://hosted.uslandrecords.com/cgibin/homepage?County=8007)).
 
 ACRIS has two types of document "classes":
+
 **Real Property Records**:- _or documents that are associated to the property itself_. This includes Deeds and Other Conveyances, Mortgages & Instruments and Other Documents classes in ACRIS. 
 
 **Personal Property Records**:- _or  documents that follow an individual_, though it does impact the real property. This includes UCC and Federal Liens class in ACRIS. 
