@@ -29,21 +29,61 @@ Each dataset has a data dictionary published on its Open Data page. They have al
 
 This dataset has the following tables:
 
+`real_property_master` - Document Details for Real Property Related Documents Recorded in ACRIS
 
-* `real_property_legals` - Property Details for Real Property Related Documents Recorded in ACRIS
-* `real_property_master` - Document Details for Real Property Related Documents Recorded in ACRIS
-* `real_property_parties` - Party Names for Real Property Related Documents Recorded in ACRIS
-* `real_property_references` - Document Cross References for Real Property Related Documents Recorded in ACRIS
-* `real_property_remarks` - Document Remarks for Real Property Related Documents Recorded in ACRIS
-* `personal_property_legals` - Property Details for Personal Property Related Documents Recorded in ACRIS
-* `personal_property_master` - Document Details for Personal Property Related Documents Recorded in ACRIS
-* `personal_property_parties` - Party Names for Personal Property Related Documents Recorded in ACRIS
-* `personal_property_references` - Document Remarks for Personal Property Related Documents Recorded in ACRIS
-* `personal_property_remarks` - Document Remarks for Personal Property Related Documents Recorded in ACRIS
-* `acris_country_codes` - ACRIS Countries mapping for Codes in the ACRIS Real and Personal Parties Property Datasets
-* `acris_document_control_codes` - ACRIS Document Type and Class Code mappings for Codes in the ACRIS Real and Personal Property Master Datasets
-* `acris_property_type_codes` - ACRIS State mapping for Codes in the ACRIS Real and Personal Property Legals Datasets
-* `acris_ucc_collateral_codes` - ACRIS Collateral Type mapping for Codes in the ACRIS Personal Property Master Dataset
+For each document there is one and only one master record. As such the master record contains attributes for a document that can appear only once for a document like the document type, date and recorded date and time. The first field of the master record is the 16 character ACRIS document id which uniquely identifies a document in ACRIS. This document id is included in each subsequent record type and can be used to link these records back to the master record. This document id can also be used to look up the document in ACRIS Document Search.
+
+`real_property_legals` - Property Details for Real Property Related Documents Recorded in ACRIS
+
+Each document may have zero or more associated properties. If a document has associated properties, there will be one legals record for each property. Legals records can be linked back to the original document by the first 16 character field of the record which is the document id.
+
+`real_property_parties` - Party Names for Real Property Related Documents Recorded in ACRIS
+
+Each document may have zero or more associated parties. If a document has associated properties, there will be one parties record for each party. Parties records can be linked back to the original document by the first 16 character field of the record which is the document id. 
+
+`real_property_references` - Document Cross References for Real Property Related Documents Recorded in ACRIS
+
+Each document may have zero or more associated references to other documents. If a document has associated references, there will be one reference record for each reference.  Reference records can be linked back to the original document by the first 16 character field of the record which is the document id.
+
+`real_property_remarks` - Document Remarks for Real Property Related Documents Recorded in ACRIS
+
+Each document may have zero or more associated text remarks. If a document has associated remarks, the remark may potentially be split into a number of remarks records dependent on the length of the remark. Following the layout below each remarks record will include up to 232 characters of the remark; remarks longer than 232 characters will be split into separate sequentially identified records each containing 232 characters of the remark. The original remark as displayed in ACRIS Document Search can be composed by concatenating in Sequence order all remarks with the same Document ID. This Document ID can then be used to link back to the original document by the first 16 character document id field.
+
+`personal_property_master` - Document Details for Personal Property Related Documents Recorded in ACRIS
+
+For each document there is one and only one master record. As such the master record contains attributes for a document that can appear only once for a document like the document type, date and recorded date. The first 16 character field of the master record is the ACRIS document id which uniquely identifies a document in ACRIS. This document id is included in each subsequent record type and can be used to link these records back to the master record. This document id can also be used to look up the document in ACRIS Document Search.
+
+`personal_property_legals` - Property Details for Personal Property Related Documents Recorded in ACRIS
+
+Each document may have zero or more associated properties. If a document has associated properties, there will be one legals record for each property.  Legals records can be linked back to the original document by the first 16 character field of the record which is the document id. 
+
+`personal_property_parties` - Party Names for Personal Property Related Documents Recorded in ACRIS
+
+Each document may have zero or more associated parties. If a document has associated properties, there will be one parties record for each party.  Parties records can be linked back to the original document by the first 16 characters of the record which is the document id. 
+
+`personal_property_references` - Document Remarks for Personal Property Related Documents Recorded in ACRIS
+
+Each document may have zero or more associated references to other documents. If a document has associated references, there will be one reference record for each reference.  Reference records can be linked back to the original document by the first 16 character field of the record which is the document id.
+
+`personal_property_remarks` - Document Remarks for Personal Property Related Documents Recorded in ACRIS
+
+Each document may have zero or more associated text remarks. If a document has associated remarks, the remark may potentially be split into a number of remarks records dependent on the length of the remark. Following the layout below each remarks record will include up to 232 characters of the remark; remarks longer than 232 characters will be split into separate sequentially identified records each containing 232 characters of the remark. The original remark as displayed in ACRIS Document Search can be composed by concatenating in Sequence order all remarks with the same Document ID. This Document ID can then be used to link back to the original document using the first 16 character document id field. 
+
+`acris_document_control_codes` - ACRIS Document Type and Class Code mappings for Codes in the ACRIS Real and Personal Property Master Datasets
+
+The Document Control Codes record maps the short codes stored in ACRIS to descriptive names as displayed in ACRIS Document Search.
+
+`acris_ucc_collateral_codes` - ACRIS Collateral Type mapping for Codes in the ACRIS Personal Property Master Dataset
+
+The UCC Collateral Codes record maps the short codes stored in ACRIS to descriptive collateral types as displayed in ACRIS Document Search. 
+
+`acris_country_codes` - ACRIS Countries mapping for Codes in the ACRIS Real and Personal Parties Property Datasets
+
+The Country Codes record maps the short codes stored in ACRIS to descriptive country names as displayed in ACRIS Document Search. 
+
+`acris_property_type_codes` - ACRIS State mapping for Codes in the ACRIS Real and Personal Property Legals Datasets
+
+The Property Type Codes record maps the short codes stored in ACRIS to descriptive property types as displayed in ACRIS Document Search. 
 
 
 ## Example queries
