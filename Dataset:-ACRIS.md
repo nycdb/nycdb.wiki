@@ -27,6 +27,19 @@ Each dataset has a data dictionary published on its Open Data page. They have al
 
 ## Tables
 
+Each Real Property Record or Personal Property Record contains:
+* A master record 
+* Zero or more lot(property) records 
+* Zero or more party records 
+* Zero or more cross-reference records 
+* Zero or more remarks records 
+
+The “Document ID” in the master record is used to link all other record types to a master record.  To find all of the lot (property) records associated with a master record, simply retrieve all records in the property dataset with the same “Document ID” as the selected master record.  The same process should be repeated for Party, Cross Reference and Remark records.
+
+<img width="600" alt="acris-schema" src="https://user-images.githubusercontent.com/16906516/207470471-bffc2a5e-d001-4973-b057-043ff0f32661.png">
+
+<br/>  
+
 This dataset has the following tables:
 
 `real_property_master` - Document Details for Real Property Related Documents Recorded in ACRIS
