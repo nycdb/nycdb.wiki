@@ -90,8 +90,6 @@ This dataset has the following tables:
 
 Following are some useful SQL queries related to the dataset.
 
-### Obtaining all Class C Funky Things
-
 ### How many total units and total residential units are there in each zoning code
 
 The `pluto_latest` table has information on lot zoning districts such as:
