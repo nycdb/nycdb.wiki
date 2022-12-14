@@ -1,13 +1,13 @@
 # PLUTO
 
-The `pluto_lates` dataset can be added to NYCDB by running:
+The `pluto_latest` dataset can be added to NYCDB by running:
 
-> nycdb --download pluto_latest
+> nycdb --download pluto_latest  
 > nycdb --load pluto_latest
 
 Specific versions of PLUTO can be added by specifying their version name e.g.:
 
-> nycdb --download pluto_22v1
+> nycdb --download pluto_22v1  
 > nycdb --load pluto_22v1
 
 ## Provenance
