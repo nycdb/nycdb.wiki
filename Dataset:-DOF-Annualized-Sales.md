@@ -1,0 +1,3 @@
+To be added...
+
+https://www.nyc.gov/site/finance/taxes/property-annualized-sales-update.page
