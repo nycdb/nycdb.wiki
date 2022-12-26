@@ -42,3 +42,42 @@ Neighborhood Tabulation Areas or NTAs, are aggregations of census tracts that ar
 ## Public Use Microdata Areas (PUMAs)
 
 PUMAs were created by the Department of City Planning (DCP) to aid city agencies in administering public services, and to support PlaNYC, the thirty-year (2000-2030) sustainability plan for NYC. They’re also used for disseminating American Community Survey (ACS) estimates. PUMAs have a minimum population of 100,000, are aggregated from census tracts, and are either approximate Community Districts, or combinations of Community Districts.
+
+## Tax Class
+
+Property in NYC is divided into 4 classes:
+
+* **Class 1**: Most residential property of up to three units (family homes and small stores or offices with one or two apartments attached), and most condominiums that are not more than three stories.
+* **Class 2**: All other property that is not in Class 1 and is primarily residential (rentals, cooperatives and condominiums). Class 2 includes:
+  * **Sub-Class 2a**  (4 -  6 unit rental building);
+  * **Sub-Class 2b**  (7 - 10 unit rental building);
+  * **Sub-Class 2c**  (2 - 10 unit cooperative or condominium); and
+* **Class 2**  (11 units or more).
+* **Class 3**: Most utility property.
+* **Class 4**: All commercial and industrial properties, such as office, retail, factory buildings and all other properties not included in tax classes 1, 2 or 3.
+
+Valid values:                                       
+```
+TAX CLASS  1  = 1-3 UNIT RESIDENCES                       
+TAX CLASS  1A = 1-3 STORY CONDOMINIUMS ORIGINALLY A CONDO                    
+TAX CLASS  1B = RESIDENTIAL VACANT LAND                   
+TAX CLASS  1C = 1-3 UNIT CONDOMINUMS ORIGINALLY TAX CLASS 1                
+TAX CLASS  1D = SELECT BUNGALOW COLONIES                  
+TAX CLASS  2  = APARTMENTS                                
+TAX CLASS  2A = APARTMENTS WITH 4-6  UNITS                
+TAX CLASS  2B = APARTMENTS WITH 7-10 UNITS                
+TAX CLASS  2C = COOPS/CONDOS WITH 2-10 UNITS              
+TAX CLASS  3  = UTILITIES (EXCEPT CEILING RR)             
+TAX CLASS  4A = UTILITIES - CEILING RAILROADS             
+TAX CLASS  4  = ALL OTHERS
+```
+
+Source: [DOF Definitions of Property Assessment Terms](https://www.nyc.gov/site/finance/taxes/definitions-of-property-assessment-terms.page) & [DOF Tax Lien Sale List](https://data.cityofnewyork.us/City-Government/Tax-Lien-Sale-Lists/9rz4-mjek) data-dictionary
+
+## Building Class
+
+A (two-character) code describing the major use of structures on the tax lot.
+
+The first character is a letter for the general category (eg. `C` = Walk Up Apartments), and a the second character is a number for the specific sub-type (eg. C1 = Over Six Families Without Stores).
+
+For more details see [DOF's complete list of building class codes and descriptions](https://www1.nyc.gov/assets/finance/jump/hlpbldgcode.html) ([CSV version](https://github.com/austensen/nyc-dof-building-class/blob/master/data/dof_bldg_class_desc.csv)), [PLUTO's data-dictionary entry](https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/PLUTODD.pdf?v=22v3#page=18)
