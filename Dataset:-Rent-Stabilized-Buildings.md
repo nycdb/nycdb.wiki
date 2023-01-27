@@ -485,6 +485,14 @@ The information of interests here are the number or rent stablized units as well
 <td>pdfsoa2020</td>
 <td> text</td>
 </tr>
+<tr>
+<td>uc2021</td>
+<td> integer</td>
+</tr>
+<tr>
+<td>pdfsoa2021</td>
+<td> text</td>
+</tr>
 </tbody></table>
 </details>
 
@@ -494,7 +502,7 @@ Each dataset contains 1 table, described below:
 
 * `rentstab` is a compilation of information from tax bills as well as relevant property information for rent stablized buildings, including BBLs and number of units.
 * `rentstab_summary` summarizes information of `rentstab` including total number of rent stablized units and the change of units between 2007 to 2017.
-* `rentstab_v2` has the count of rent stablized units from 2018-2020 with corresponding BBLs.
+* `rentstab_v2` has the count of rent stabilized units from 2018-2021 with corresponding BBLs.
 
 ## Example queries
 
@@ -502,7 +510,7 @@ Following are some useful SQL queries related to the dataset.
 
 ### Obtaining change in count of units for specific building
 
-The `rentstab_summary` table has statistical information of the change of the count of rent stablized units. You can pull that number if you know the BBL of the building:
+The `rentstab_summary` table has statistical information of the change of the count of rent stabilized units. You can pull that number if you know the BBL of the building:
 
 ```sql
 SELECT percentchange FROM rentstab_summary WHERE ucbbl = '2026080032';
@@ -535,3 +543,5 @@ SELECT borough, sum(unitsres) AS total_res_units,
 ```
 
 ## Known Issues and Data Pitfalls
+
+The count of rent stabilized units are self-reported by the landlord when they register them with DHCR, and so it's not uncommon for no units to be recorded in some years then reappear later. Given this, it shouldn't be assumed that every time a building goes from a large number of units in one year to none the next that this is a true loss of all those rent stabilized units. 
