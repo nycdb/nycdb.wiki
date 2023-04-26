@@ -350,6 +350,7 @@ The information of interests here are the number or rent stabilized units as wel
 </tbody></table>
 </details>
 
+> Note: all the descriptions have not yet been added here, but you can find them in the [original documentation](https://github.com/talos/nyc-stabilization-unit-counts#a-summary-of-building-changes-over-the-seven-year-span). 
 <details>
 <summary>Click here for `rentstab_summary` data dictionary</summary>
 <table class="table table-bordered table-hover table-condensed">
