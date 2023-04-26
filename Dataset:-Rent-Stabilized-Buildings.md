@@ -1,6 +1,6 @@
 # Rent Stablization
 
-There are 3 kinds of rent stablization datasets available:
+There are 3 kinds of rent stabilization datasets available:
 * `rentstab`
 * `rentstab_summary`
 * `rentstab_v2`
@@ -21,7 +21,9 @@ The dataset is scrapped from Department of Finance (DOF) tax bills. 2 different 
 * [talos/nyc-stabliziation-unit-counts](https://github.com/talos/nyc-stabilization-unit-counts)
   > Liberate NYC DOF tax documents to a machine readable format.
 * [JustFixNYC/nyc-doffer](https://github.com/JustFixNYC/nyc-doffer)
-  > A tool that scrapes the NYC Department of Finance (DOF) website for financial statements, and provides net operating income and rent stablization units.
+  > A tool that scrapes the NYC Department of Finance (DOF) website for financial statements, and provides net operating income and rent stabilization units.
+
+The 3 datasets are available as CSV ([rentstab](https://taxbillsnyc.s3.amazonaws.com/joined.csv), [rentstab_summary](https://taxbillsnyc.s3.amazonaws.com/changes-summary.csv), [rentstab_v2](https://s3.amazonaws.com/justfix-data/rentstab_counts_from_doffer_2021.csv))
 
 ## Context
 
