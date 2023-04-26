@@ -29,9 +29,11 @@ The 3 datasets are available as CSV ([rentstab](https://taxbillsnyc.s3.amazonaws
 
 The DOF publishes a variety of fiscal information for a given property, including tax bills every quarter and statements of accounts. Tax bills hold information like property tax due, assessed property value, and number of units in a building.
 
-The information of interests here are the number or rent stablized units as well as relevant financial information like net operating income.
+The information of interests here are the number or rent stabilized units as well as relevant financial information like net operating income.
 
 ## Data dictionary
+
+> Note: `uc` used in many of the column names stands for "unit count" and the columns like `uc2018` are the count of rent stabilized units in that property in that year. `ucbbl` is just the [boro-block-lot](https://github.com/nycdb/nycdb/wiki/Glossary#borough-block-lot-bbl) and the `uc` is just a holdover naming convention from a historic file.
 
 <details>
 <summary>Click here for `rentstab` data dictionary</summary>
@@ -42,38 +44,38 @@ The information of interests here are the number or rent stablized units as well
 </tr></thead>
 <tbody><tr>
 <td>borough</td>
-<td> text</td>
-<td> </td>
+<td>text</td>
+<td>2-character borough name (MN, BX, BK, QN, SI)</td>
 </tr>
 <tr>
 <td>ucbbl</td>
-<td> char(10)</td>
-<td> </td>
+<td>char(10)</td>
+<td>[Borough-Block-Lot](https://github.com/nycdb/nycdb/wiki/Glossary#borough-block-lot-bbl) (property ID)</td>
 </tr>
 <tr>
 <td>uc2007</td>
-<td> integer</td>
-<td> </td>
+<td>integer</td>
+<td>The rent stabilized unit count in 2007. This is based off of the rent stabilization surcharge dated "4/1/2007", which appears in tax bills starting 2008. The parser sums these counts when a single tax bill includes multiple buildings, but is careful not to double-count if previous years' surcharges reappear.</td>
 </tr>
 <tr>
 <td>est2007</td>
-<td> boolean</td>
-<td> </td>
+<td>boolean</td>
+<td>Whether or not this is an estimated unit count. As registration is voluntary, it is common for a building to miss a year, or even several. See [Caveats](https://github.com/talos/nyc-stabilization-unit-counts#caveats) from the original Tax Bills GitHub for information about how estimates are derived.</td>
 </tr>
 <tr>
 <td>dhcr2007</td>
-<td> boolean</td>
-<td> </td>
+<td>boolean</td>
+<td>Whether the building appeared on DHCR's list that year. Blank if DHCR did not publish a list for that year.</td>
 </tr>
 <tr>
 <td>abat2007</td>
-<td> text[]</td>
-<td> </td>
+<td>text[]</td>
+<td>A list of all abatements and exemptions claimed on that year's tax bill. This includes 421a, J51, 420C (LIHTC), SCRIE, DRIE, and several others.</td>
 </tr>
 <tr>
 <td>uc2008</td>
-<td> integer</td>
-<td> </td>
+<td>integer</td>
+<td></td>
 </tr>
 <tr>
 <td>est2008</td>
@@ -273,77 +275,77 @@ The information of interests here are the number or rent stablized units as well
 <tr>
 <td>cd</td>
 <td> smallint</td>
-<td> </td>
+<td>The community district, from PLUTO. All remaining columns are from PLUTO.</td>
 </tr>
 <tr>
 <td>ct2010</td>
 <td> text</td>
-<td> </td>
+<td>Census tract in 2010 census.</td>
 </tr>
 <tr>
 <td>cb2010</td>
-<td> text</td>
-<td> </td>
+<td>text</td>
+<td>Census block in 2010 census.</td>
 </tr>
 <tr>
 <td>council</td>
 <td> integer</td>
-<td> </td>
+<td>The city council district.</td>
 </tr>
 <tr>
 <td>zipcode</td>
 <td> char(5)</td>
-<td> </td>
+<td>The zip code.</td>
 </tr>
 <tr>
 <td>address</td>
 <td> text</td>
-<td> </td>
+<td>An address for the lot, although it could have several.</td>
 </tr>
 <tr>
 <td>ownername</td>
 <td> text</td>
-<td> </td>
+<td>The name of the lot's owner. Oftentimes just an LLC.</td>
 </tr>
 <tr>
 <td>numbldgs</td>
 <td> smallint</td>
-<td> </td>
+<td>The number of buildings on the lot.</td>
 </tr>
 <tr>
 <td>numfloors</td>
 <td> numeric</td>
-<td> </td>
+<td>The approximate number of floors on the lot's buildings.</td>
 </tr>
 <tr>
 <td>unitsres</td>
 <td> integer</td>
-<td> </td>
+<td>An approximate number of residential units in the lot's buildings.</td>
 </tr>
 <tr>
 <td>unitstotal</td>
 <td> integer</td>
-<td> </td>
+<td>An approximate number of residential & commercial units in the lot's buildings.</td>
 </tr>
 <tr>
 <td>yearbuilt</td>
 <td> smallint</td>
-<td> </td>
+<td>An approximate year built, not particularly accurate. Especially poor quality in older buildings.</td>
 </tr>
 <tr>
 <td>condono</td>
 <td> smallint</td>
-<td> </td>
+<td>The condo number, which links together different lots into a single condo development.</td>
 </tr>
 <tr>
 <td>lon</td>
 <td> numeric</td>
-<td> </td>
+<td>The lot's centerpoint longitude.</td>
 </tr>
 <tr>
 <td>lat</td>
 <td> numeric</td>
-<td> </td>
+<td>The lot's centerpoint latitude.</td>
 </tr>
 </tbody></table>
 </details>
