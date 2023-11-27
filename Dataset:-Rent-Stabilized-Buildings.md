@@ -16,14 +16,14 @@ Replace `rentstab` with any of the above listed datasets to add to the database.
 
 ## Provenance
 
-The dataset is scrapped from Department of Finance (DOF) tax bills. 2 different tools are used to compile the data - you can read more about the methodology in the corresponding repos:
+The dataset is compiled by scraping the number of registered rent stabilized units from NYC Department of Finance (DOF) tax bill PDF documents each year. There are two different tools that have done this web scraping work; you can read more about the methodology in the corresponding repos:
 
-* [talos/nyc-stabliziation-unit-counts](https://github.com/talos/nyc-stabilization-unit-counts)
+* [talos/nyc-stabliziation-unit-counts](https://github.com/talos/nyc-stabilization-unit-counts) (2007-2017)
   > Liberate NYC DOF tax documents to a machine readable format.
-* [JustFixNYC/nyc-doffer](https://github.com/JustFixNYC/nyc-doffer)
+* [JustFixNYC/nyc-doffer](https://github.com/JustFixNYC/nyc-doffer) (2018-present)
   > A tool that scrapes the NYC Department of Finance (DOF) website for financial statements, and provides net operating income and rent stabilization units.
 
-The 3 datasets are available as CSV ([rentstab](https://taxbillsnyc.s3.amazonaws.com/joined.csv), [rentstab_summary](https://taxbillsnyc.s3.amazonaws.com/changes-summary.csv), [rentstab_v2](https://s3.amazonaws.com/justfix-data/rentstab_counts_from_doffer_2021.csv))
+The three datasets are available as CSV ([rentstab](https://taxbillsnyc.s3.amazonaws.com/joined.csv), [rentstab_summary](https://taxbillsnyc.s3.amazonaws.com/changes-summary.csv), [rentstab_v2](https://s3.amazonaws.com/justfix-data/rentstab_counts_from_doffer_2021.csv))
 
 ## Context
 
