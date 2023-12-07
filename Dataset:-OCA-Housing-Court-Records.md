@@ -55,6 +55,9 @@ This dataset is updated on a weekly basis (every Tuesday) with new cases added, 
 #### `oca_warrants`
 >All the warrants associated with the judgments for each case. (Can be zero, one, or more entries for each case)
 
+#### `oca_metadata`
+>Metadata about the cases and when they first appear, get updated, or are deleted from the raw OCA extract. This table is added as part of the data process we do, and is not directly included in the raw files. (One entry for each case, may include records for cases deleted from all other tables)
+
 
 ## Data dictionary
 
