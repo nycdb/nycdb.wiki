@@ -9,7 +9,7 @@ nycdb --load dob_vacate_orders
 
 ## Provenance
 
-The dataset was received from the Department of Buildings (DOB) through a FOIL request 11/5.
+The dataset was received from the Department of Buildings (DOB) through a FOIL request 11/5/2022. It covers vacate orders from 1/2012 through 9/2022.
 
 ## Data dictionary
 
