@@ -28,6 +28,102 @@ The dataset comes from the NYC open data portal's [Housing Litigations](https://
 
 You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/59kj-x8nc/files/f1fa59a6-f45d-4109-bbf0-811aacc3fa1a?download=true&filename=Housing_Litigations_Data_Dictionary.pdf).
 
+<details>
+ <summary>Click to Expand the Data Dictionary</summary>
+ <table class="table table-bordered table-hover table-condensed">
+ <thead><tr><th title="Field #1">Column Name</th>
+ <th title="Field #2">Column Description</th>
+ </tr></thead>
+ <tbody>
+ <tr>
+ <td>Litigation ID</td>
+ <td>Unique number identifying the case</td>
+ </tr>
+ <tr>
+ <td>Building ID</td>
+ <td>Unique identifier of the building</td>
+ </tr>
+ <tr>
+ <td>Boro ID</td>
+ <td>A code between 1 and 5 denoting borough value below</td>
+ </tr>
+ <tr>
+ <td>Boro</td>
+ <td>A borough is one of five administrative divisions in New York City</td>
+ </tr>
+ <tr>
+ <td>House Number</td>
+ <td>The house number in the address of a building</td>
+ </tr>
+ <tr>
+ <td>Street Name</td>
+ <td>The street name is a component of the address of a building</td>
+ </tr>
+ <tr>
+ <td>Zip</td>
+ <td>The zip field is the ZIP code where the entity is located</td>
+ </tr>
+ <tr>
+ <td>Block</td>
+ <td>The block is the NYC Department of Finance (DOF) defined tax
+block of the building</td>
+ </tr>
+ <tr>
+ <td>Lot</td>
+ <td>The Lot is used by the NYC Department of Finance to uniquely
+identify a non-overlapping subdivision of a block. Tax Block
+Numbers and Tax Lot Numbers are used to define an area of
+commonality for the purposes of paying taxes. All structures have a
+block and lot number.</td>
+ </tr>
+ <tr>
+ <td>Case Type</td>
+ <td>See the descriptions of the case type data below</td>
+ </tr>
+ <tr>
+ <td>Case Open Date</td>
+ <td>The date that the case was filed with the Court.</td>
+ </tr>
+ <tr>
+ <td>Case Status</td>
+ <td>The date that the case was filed with the Court.</td>
+ </tr>
+ <tr>
+ <td>Open Judgment</td>
+ <td>A “Y” indicates that civil penalties are owed to HPD after the Court
+issued a judgment against the owners of a building awarding civil
+penalties to HPD.</td>
+ </tr>
+ <tr>
+ <td>Finding of Harassment</td>
+ <td>After Inquest: Judgments entered for an order and/or civil penalties
+upon default where there was no appearance in Court by the named
+respondent(s). If any of these judgments are vacated by the Court,
+they will be removed from this list.
+After Trial: Judgments awarded by the Court at the conclusion of
+trial at which evidence was presented.</td>
+ </tr>
+ <tr>
+ <td>Finding Date</td>
+ <td>The date that the decision was made by the Court.</td>
+ </tr>
+ <tr>
+ <td>Penalty</td>
+ <td>The penalty awarded by the Court in the case when harassment is
+found. This amount includes all penalties, including harassment
+penalties.</td>
+ </tr>
+ <tr>
+ <td>Respondent Name/Organization</td>
+ <td>The party or parties against whom a case has been commenced. The
+respondent was not necessarily the owner at the time of the case
+and, even if so, may no longer be the owner of the property at the
+time this report is generated.</td>
+ </tr>
+ </tbody>
+ </table>
+</details>
+
 ## Tables
 
 This dataset has the following tables:
