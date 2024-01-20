@@ -490,12 +490,33 @@ This dataset has the following tables:
 
 Following are some useful SQL queries related to the dataset.
 
-### TBD! 
+### Get top 50 longest complete alterations 
 
-The `dcp_housingdb` table has information on all NYC Department of Buildings (DOB)-approved housing construction and demolition jobs filed or completed in NYC since January 1, 2010.
+The `dcp_housingdb` table has information on all NYC Department of Buildings (DOB)-approved housing construction and demolition jobs filed or completed in NYC since January 1, 2010. `dcp_housingdb` contains, in particular, information on type of occupancy, length of time, type of job, and the status of the job, which can tell you about how long certain renovations in residential buildings can go on. There are two types of date considerations, which are the columns `compltyear` and `permityear` as integers, and `datefiled` and `datecomplt` as datetime objects. For our purposes, we're using the integer columns as the `datecomplt` column is not always filled in.
+
+After creating a new column with the length of time, we filter the dataset by types and ownership in order to gain specific insight into types of buildings. Finally, we order the created column in descending order and limit it to 50 rows in order to see the most egregious lengths of time. This script can be modified to answer similar questions by changing the filters, order by, or limit.
 
 ```sql
-something?
+select *, compltyear-permityear as constlen from dcp_housingdb
+where occprop = 'Residential: 3 or More Units (R-2)'
+and jobtype = 'Alteration'
+and ownership = 'Private For-Profit: Corporation'
+and jobstatus = '5. Completed Construction'
+order by constlen desc
+limit (50)
+```
+
+### Retrieve total amount of alterations in residential buildings grouped by status
+
+As a small preliminary note, the `dcp_housing db` dataset is updated annually around June for the previous year. With the current data that we have, we can retrieve aggregated amounts of filings that indicate the project's status. In this particular example, we're also filtering by `jobtype`, `occprop`, and `ownership`, which will tell us about a specific subset of projects. We then group the remaining rows by their job status and list them in descending order to understand which job statuses are more numerous.
+
+```sql
+select count(*), jobstatus from dcp_housingdb
+where occprop = 'Residential: 3 or More Units (R-2)'
+and jobtype = 'Alteration'
+and ownership = 'Private For-Profit: Corporation'
+group by jobstatus
+order by count desc
 ```
 
 ## Known Issues and Data Pitfalls
