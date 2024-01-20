@@ -24,80 +24,96 @@ You can download the [data JSON](https://data.cityofnewyork.us/resource/855j-jad
  <th title="Field #3">description</th>
  </tr></thead>
  <tbody><tr>
- <td>BIN</td>
+ <td>bin</td>
  <td>char(7)</td>
  <td>7-digit number. Building Identification Number assigned by Department of City Planning.</td>
  </tr>
  <tr>
- <td>Violation Issue Date</td>
+ <td>violationIssueDate</td>
  <td>date</td>
  <td>The date of violation issuance.</td>
  </tr>
  <tr>
- <td>Violation Number</td>
+ <td>violationNumber</td>
  <td>text</td>
  <td>
 The violation identifier.</td>
  </tr>
  <tr>
- <td>housenumber</td>
+ <td>violationType</td>
  <td>text</td>
- <td>House number for the address of the building identified in the complaint.</td>
+ <td>The type of violation issued.</td>
  </tr>
  <tr>
- <td>zipcode</td>
+ <td>violationRemarks</td>
  <td>text</td>
- <td>Zip code for the address of the building identified in the complaint.</td>
+ <td>Note recorded about the violation.</td>
  </tr>
  <tr>
- <td>housestreet</td>
+ <td>violationStatus</td>
  <td>text</td>
- <td>Street name for the address of the building identified in the complaint.</td>
+ <td>The status of the violation.</td>
  </tr>
  <tr>
- <td>bin</td>
- <td>integer</td>
- <td>Building Identification Number, assigned by City Planning, for the address of the building identified in the complaint.</td>
- </tr>
- <tr>
- <td>communityboard</td>
- <td>integer</td>
- <td>Community board for the address of the building identified in the complaint. 3-digit identifier: Borough code = first position, last 2 = community board.</td>
- </tr>
- <tr>
- <td>specialdistrict</td>
+ <td>deviceNumber</td>
  <td>text</td>
- <td>Indicates whether or not the building identified in the complaint is located in a Special District.</td>
+ <td>The devices identification number.</td>
  </tr>
  <tr>
- <td>complaintcategory</td>
+ <td>deviceType</td>
  <td>text</td>
- <td>2-digit, alphanumeric, DOB Complaint Category Codes. (<a href="http://www1.nyc.gov/assets/buildings/pdf/complaint_category.pdf">Current list of DOB complaint codes</a>. Historical list can be found on the Categories tab of the <a href="https://data.cityofnewyork.us/api/views/eabe-havv/files/e19c463a-69dd-4810-ae72-3c7c7fc657f8?download=true&amp;filename=DD_DOB_Complaints_Received_2019-08-21.xlsx">Data Dictionary</a>.</td>
+ <td>The specific type of device.</td>
  </tr>
  <tr>
- <td>unit</td>
- <td>text</td>
- <td>The most recent unit that was assigned to this complaint. It may have been initially assigned to one unit, and then referred to another unit for disposition.</td>
- </tr>
- <tr>
- <td>dispositiondate</td>
+ <td>cycleEndDate</td>
  <td>date</td>
- <td>Date that the disposition for the complaint was entered into BIS.</td>
+ <td>The end date of the compliance cycle.</td>
  </tr>
  <tr>
- <td>dispositioncode</td>
+ <td>borough</td>
  <td>text</td>
- <td>2-digit, alphanumeric, Disposition Code of Complaint. (<a href="http://www1.nyc.gov/assets/buildings/pdf/bis_complaint_disposition_codes.pdf">Complete List of codes</a>)</td>
+ <td>
+The borough where the violating condition was observed.</td>
  </tr>
  <tr>
- <td>inspectiondate</td>
- <td>date</td>
- <td>Date that the inspection was performed.</td>
+ <td>block</td>
+ <td>number</td>
+ <td>
+The block where the violating condition was observed.</td>
  </tr>
  <tr>
- <td>dobrundate</td>
- <td>date</td>
- <td>Date when query is run and pushed to Open Data. Could be used to differentiate report dates.</td>
+ <td>lot</td>
+ <td>number</td>
+ <td>
+The lot where the violating condition was observed.</td>
+ </tr>
+ <tr>
+ <td>houseNumber</td>
+ <td>text</td>
+ <td>
+The address number where the violating condition was observed.</td>
+ </tr>
+ <tr>
+ <td>street</td>
+ <td>text</td>
+ <td>The address name where the violating condition was observed.</td>
+ </tr>
+ <tr>
+ <td>city</td>
+ <td>text</td>
+ <td>
+The city where the violating condition was observed.</td>
+ </tr>
+ <td>state</td>
+ <td>text</td>
+ <td>
+The state where the violating condition was observed.</td>
+ </tr>
+<tr>
+ <td>zip</td>
+ <td>text</td>
+ <td>
+The postal code where the violating condition was observed.</td>
  </tr>
  </tbody></table>
 </details>
