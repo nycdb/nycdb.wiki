@@ -188,3 +188,17 @@ Dataset published by HPD and updated as of January 20, 2024. Contains informatio
 </tr>
 </tbody></table>
 </details>
+
+## Tables
+
+This dataset has the following tables:
+
+* `hpd_hwo_charges` is the only table in this dataset 
+
+## Example queries
+
+TBD
+
+## Known Issues and Data Pitfalls
+
+*TBD
