@@ -5,8 +5,8 @@ DOB Job Application Filings
 The `dobjobs` dataset consists of two tables: `dobjobs` and `dob_now_jobs`. They can both be added to NYCDB by running.
 
 ```
-> nycdb --dobjobs
-> nycdb --dobjobs
+> nycdb --download dobjobs
+> nycdb --load dobjobs
 ```
 
 ## Provenance
