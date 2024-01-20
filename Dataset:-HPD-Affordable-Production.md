@@ -2,7 +2,7 @@ HPD Affordable Production
 
 # hpd_affordable_production
 
-The `hpd_affordable_production` dataset consists of two tables: `hpd_affordable_building` and `hpd_affordable_project`. They can both be added to NYCDB by running.
+The `hpd_affordable_production` dataset consists of two tables: `hpd_affordable_building` and `hpd_affordable_project`. They can both be added to nycdb by running.
 
 ```
 > nycdb --download hpd_affordable_production
