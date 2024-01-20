@@ -1,4 +1,9 @@
-The <code>Speculation Watch List</code> dataset can be added to NYCDB by running... (TBD)
+The <code>speculation_watch_list</code> dataset can be added to NYCDB by running:
+
+```
+> nycdb --download speculation_watch_list
+> nycdb --load speculation_watch_list
+```
 
 ## Provenance
 The dataset comes from the NYC Open Data Portal:
@@ -21,7 +26,7 @@ For all properties that HPD evaluates to assemble the speculation watch list, se
 
 ## Data dictionary
 <details>
-<summary>Click to expand the <code>Speculation Watch List</code> Data Dictionary</summary>
+<summary>Click to expand the <code>speculation_watch_list</code> Data Dictionary</summary>
 <table class="table table-bordered table-hover table-condensed">
 <thead><tr><th title="Field #1">column_name</th>
 <th title="Field #2">data_type</th>
@@ -153,7 +158,7 @@ For all properties that HPD evaluates to assemble the speculation watch list, se
 ## Tables
 
 This dataset has the following tables:
-*  <code>Speculation Watch List</code> is the only table in this dataset. 
+*  <code>speculation_watch_list</code> is the only table in this dataset. 
 
 ## Known issues and data pitfalls
 - Building Identification Numbers may not be accurate since they could apply to more than one borough/block/lot. Use bbl instead.
