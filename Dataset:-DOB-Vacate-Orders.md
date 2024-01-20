@@ -78,8 +78,11 @@ The dataset was received from the Department of Buildings (DOB) through a FOIL r
 </tbody></table>
 </details>
 
+## Tables
 
+This dataset has the following tables:
 
+## Example Queries
 
 ----
 To be added...
