@@ -16,7 +16,11 @@ This dataset is published by the Department Housing Preservation and Development
 
 The creation of this dataset was established by the [Local Law 7 of 2018](https://www.nyc.gov/assets/buildings/local_laws/ll7of2018.pdf), with additional details about criteria for inclusion listed in [28 RCNY Chapter 52](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-109978).
 
-According to both these sources, properties are added to the speculation watch list if their capitalization rates (net operating income divided by sales price) are below the borough-wide median rate. Properties are only evaluated for the watch list if they are a) completely residential with at least 11 units, or b) mixed-use with 7+ residential units and at least one commercial unit.
+According to both these sources, properties are added to the speculation watch list if their capitalization rates (net operating income divided by sales price) are below the borough-wide median rate. Properties are only evaluated for the watch list if they are 
+1. Completely residential with at least 11 units, or
+2. Mixed-use with 7+ residential units and at least one commercial unit.
+
+Inclusion on the watch list doesn't necessarily have any consequences for the property owner.
 
 The median capitalization rate of each borough is calculated based on all "qualified transactions" carried out over the last four fiscal quarters. Properties can be removed from the list if they begin providing affordable housing and in some other cases. Individuals can also email HPD to challenge the inclusion of a property on the list. For more details, see [28 RCNY Chapter 52](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-109978).
 
