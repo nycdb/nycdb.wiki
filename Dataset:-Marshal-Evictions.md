@@ -67,3 +67,13 @@ FROM marshal_evictions_all
 WHERE executeddate >= '2020-01-01' AND executeddate < '2021-01-01'
 GROUP BY marshalfullname
 ```
+
+### Finding the count of evictions by year (most recent first)
+
+```sql
+SELECT date_part('year',executeddate) as year, COUNT(*)
+FROM marshal_evictions_all
+GROUP BY year
+ORDER BY year DESC
+```
+
