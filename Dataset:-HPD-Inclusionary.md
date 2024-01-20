@@ -12,7 +12,6 @@ The `hpd_inclusionary` dataset can be added to NYCDB by running:
 The dataset comes from the NYC Open Data portal:
 
 * [Inclusionary Housing Projects](https://data.cityofnewyork.us/Housing-Development/Inclusionary-Housing-Projects/jafx-rvrb)
-	> Description of dataset from source.
 * [Inclusionary Housing Properties](https://data.cityofnewyork.us/Housing-Development/Inclusionary-Housing-Properties/cm6g-t7ye)
 * [Inclusionary Housing Transfers](https://data.cityofnewyork.us/Housing-Development/Inclusionary-Housing-Transfers/ej3f-9dad)
 * [Inclusionary Housing Floor Area Generated](https://data.cityofnewyork.us/Housing-Development/Inclusionary-Housing-Floor-Area-Generated/qcru-xhuq)
@@ -24,7 +23,7 @@ The Inclusionary Housing Program is designed to preserve and promote affordable 
 
 The Voluntary Inclusionary Housing program, enacted in 1987, enables a development to receive a density bonus in return for the new construction, substantial rehabilitation, or preservation of permanently affordable housing.
 
-Prospective users of the Voluntary Inclusionary Housing Open Data Files are encouraged to review the data through the (Inclusionary Housing Explorer)[https://hpd.maps.arcgis.com/apps/webappviewer/index.html?id=6d3f09240876403097c6d37a3c467917] application.
+Prospective users of the Voluntary Inclusionary Housing Open Data Files are encouraged to review the data through the [Inclusionary Housing Explorer](https://hpd.maps.arcgis.com/apps/webappviewer/index.html?id=6d3f09240876403097c6d37a3c467917) application.
 
 The Voluntary Inclusionary Housing (VIH) open data is published in four tables.
 
@@ -255,11 +254,13 @@ This dataset has the following tables:
 
 Only `hpd_inclusionary_properties` has building BBL. Projects can include multiple buildings. Buildings join to projects through `hpd_inclusionary_transfers`.
 
+![dataset schema](hpd_inclusionary_schema.png)
+
 
 ## Example queries
-
-Following are some useful SQL queries related to the dataset.
+ -tk-
 
 
 ## Known Issues and Data Pitfalls
+-tk-
 
