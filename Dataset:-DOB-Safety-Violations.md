@@ -109,6 +109,7 @@ The city where the violating condition was observed.</td>
  <td>
 The state where the violating condition was observed.</td>
  </tr>
+<tr>
  <td>zip</td>
  <td>text</td>
  <td>
