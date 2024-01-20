@@ -1,4 +1,4 @@
-# dob_complaints
+# dob_safety_violations
 
 The `dob safety violations` dataset can be added to NYCDB by running:
 
