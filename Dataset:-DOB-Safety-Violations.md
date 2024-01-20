@@ -19,24 +19,25 @@ You can download the [data JSON](https://data.cityofnewyork.us/resource/855j-jad
 <details>
  <summary>Click to Expand the Data Dictionary</summary>
  <table class="table table-bordered table-hover table-condensed">
- <thead><tr><th title="Field #1">column_name</th>
+ <thead><tr><th title="Field #1">BIN</th>
  <th title="Field #2">data_type</th>
  <th title="Field #3">description</th>
  </tr></thead>
  <tbody><tr>
- <td>complaintnumber</td>
- <td>integer</td>
- <td>7-digit complaint number starting with borough code: (1= Manhattan, 2= Bronx, 3 = Brooklyn, 4 = Queens, 5 = Staten Island). This number is assigned by Buildings Information System (BIS) when the complaint is entered into the system.</td>
+ <td>BIN</td>
+ <td>char(7)</td>
+ <td>7-digit number. Building Identification Number assigned by Department of City Planning.</td>
  </tr>
  <tr>
- <td>status</td>
- <td>text</td>
- <td>Current status of the complaint. This is based on the Disposition Code.</td>
- </tr>
- <tr>
- <td>dateentered</td>
+ <td>Violation Issue Date</td>
  <td>date</td>
- <td>Date that the complaint was entered into BIS.</td>
+ <td>The date of violation issuance.</td>
+ </tr>
+ <tr>
+ <td>Violation Number</td>
+ <td>text</td>
+ <td>
+The violation identifier.</td>
  </tr>
  <tr>
  <td>housenumber</td>
