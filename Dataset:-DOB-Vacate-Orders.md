@@ -82,7 +82,12 @@ The dataset was received from the Department of Buildings (DOB) through a FOIL r
 
 This dataset has the following tables:
 
+* `dob_vacate_orders` is the only table in this dataset.
+
+
 ## Example Queries
+
+
 
 ----
 To be added...
