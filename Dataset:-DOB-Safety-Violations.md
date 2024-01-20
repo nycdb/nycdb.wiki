@@ -105,7 +105,7 @@ You can download the [data JSON](https://data.cityofnewyork.us/resource/855j-jad
 
 This dataset has the following tables:
 
-* `dob_complaints` is the only table in this dataset.
+* `dob_safety_violations` is the only table in this dataset.
 
 ## Example queries
 
@@ -113,19 +113,19 @@ Following are some useful SQL queries related to the dataset.
 
 ### Join in BBL column from `pad_adr`
 
-The `dob_complaints` table is missing a `bbl` column, but it has `bin`, so your first step for queries may be to add in a `bbl` column from the `pad_adr` table by joining on `bin`. You can do this first step using `WITH` then write you main query below.
+The `dob_safety_violations` table is missing a `bbl` column, but it has `bin`, so your first step for queries may be to add in a `bbl` column from the `pad_adr` table by joining on `bin`. You can do this first step using `WITH` then write you main query below.
 
 ```sql
-WITH dob_complaints_bbl AS (
+WITH dob_safety_violations_bbl AS (
   SELECT
     dob.*,
     pad.bbl
-  FROM dob_complaints AS dob
+  FROM dob_safety_violations AS dob
   LEFT JOIN (SELECT DISTINCT bin, bbl FROM pad_adr) AS pad
     ON dob.bin::char(7) = pad.bin -- join on bin, making necessary data type changes
     AND pad.bin !~ '000000$' -- don't include these "dummy" bins
 )
 SELECT *
-FROM dob_complaints_bbl
+FROM dob_safety_violations_bbl
 LIMIT 100;
 ```
