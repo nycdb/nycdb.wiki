@@ -144,7 +144,7 @@ For all properties that HPD evaluates to assemble the speculation watch list, se
 <tr>
 <td>bin</td>
 <td>number</td>
-<td>BIN</td>
+<td>Building Identification Number</td>
 </tr>
 <tr>
 <td>nta</td>
