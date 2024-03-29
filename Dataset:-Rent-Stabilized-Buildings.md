@@ -23,7 +23,7 @@ The dataset of registered rent stabilized units by property is compiled by scrap
 * [JustFixNYC/nyc-doffer](https://github.com/JustFixNYC/nyc-doffer) (2018-present)
   > A tool that scrapes the NYC Department of Finance (DOF) website for financial statements, and provides net operating income and rent stabilization units.
 
-The data is split across three datasets, which are available in CSV format: ([rentstab](https://taxbillsnyc.s3.amazonaws.com/joined.csv), [rentstab_summary](https://taxbillsnyc.s3.amazonaws.com/changes-summary.csv), [rentstab_v2](https://s3.amazonaws.com/justfix-data/rentstab_counts_from_doffer_2021.csv))
+The data is split across three datasets, which are available in CSV format: ([rentstab](https://taxbillsnyc.s3.amazonaws.com/joined.csv), [rentstab_summary](https://taxbillsnyc.s3.amazonaws.com/changes-summary.csv), [rentstab_v2](https://s3.amazonaws.com/justfix-data/rentstab_counts_from_doffer_2022.csv))
 
 ## Context
 
