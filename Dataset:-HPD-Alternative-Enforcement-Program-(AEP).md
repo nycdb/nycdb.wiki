@@ -37,6 +37,8 @@ You can download the [data dictionary XLSX](https://data.cityofnewyork.us/api/vi
 <td>Building identifier used internally by HPD</td>
  </tr>
  </tbody></table>
+
+NOTE: the this data dictionary is incomplete - please refer to the xlsx file linked above
 </details>
 
 ## Tables
