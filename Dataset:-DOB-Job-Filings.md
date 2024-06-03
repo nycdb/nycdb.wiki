@@ -28,6 +28,10 @@ This dataset is composed of two tables because DOB transitioned to a new job fil
 
 You can download data dictionary workbooks for the [‘dobjobs’ table](https://data.cityofnewyork.us/api/views/ic3t-wcy2/files/9bb3688e-1bf8-4f8f-9541-ce936f1d00f4?download=true&filename=DD_DOB%20Job%20Application%20Filings_2019-06-19.xlsx) and the [‘dob_now_jobs’ table](https://data.cityofnewyork.us/api/views/w9ak-ipjd/files/73552540-2eb2-448d-8056-add0e926c032?download=true&filename=DD_DOB_NOW_Build_Job_Application_Filings_2018-06-29.xlsx). 
 
+More information on column values available on DOB website:
+* [Permit types & Job Status codes](https://www.nyc.gov/site/buildings/industry/permit-type-and-job-status-codes.page)
+* [DOB NOW filing status](https://www.nyc.gov/assets/buildings/pdf/dnb_filing_status.pdf)
+
 
 ## Tables
 
