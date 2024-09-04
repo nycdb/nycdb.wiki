@@ -20,23 +20,23 @@ The dataset comes from the NYC Open Data portal:
 ## Context
 The PLUTO data is updated monthly. Check the City Planning web site, www.nyc.gov/planning
 for update status. The date of the source data files and the base map used to create this version
-are:
+are taken from the [PLUTO 24v2 Readme](https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/pluto_readme.pdf):
 
 |  SOURCE | DATE OF DATA  |
 |---|---|
-| Department of City Planning – E-Designations  | 11/09/22  |
+| Department of City Planning – E-Designations  | 07/12/24  |
 | Department of City Planning – Zoning Map Index  | 07/31/19  |
-| Department of City Planning – NYC City Owned and Leased Properties  | 06/30/22  |
-| Department of City Planning – NYC GIS Zoning Features  | 10/31/22  |
-| Department of City Planning – Political and Administrative Districts  | 08/30/22  |
-| Department of City Planning – Geosupport version 22B  | 08/30/22  |
-| Department of Finance – Digital Tax Map (DTM)   | 11/09/22  |
-| Department of Finance – Mass Appraisal System (CAMA)  | 09/27/22  |
-| Department of Finance – Property Tax System (PTS)  | 11/07/22  |
-| Landmarks Preservation Commission – Historic Districts  | 05/26/22  |
-| Landmarks Preservation Commission – Individual Landmarks  | 06/13/22  |
-| Department of Information Telecommunications and Technology – Building Footprint Centroids  | 11/07/22 |
-| Department of Parks and Recreation – GreenThumb Garden Info   | 11/01/22  |
+| Department of City Planning – NYC City Owned and Leased Properties  | 12/21/23  |
+| Department of City Planning – NYC GIS Zoning Features  | 06/30/24  |
+| Department of City Planning – Political and Administrative Districts  | 05/06/24  |
+| Department of City Planning – Geosupport version 22B  | 05/06/24  |
+| Department of Finance – Digital Tax Map (DTM)   | 07/08/24  |
+| Department of Finance – Mass Appraisal System (CAMA)  | 07/23/24  |
+| Department of Finance – Property Tax System (PTS)  | 07/29/24  |
+| Landmarks Preservation Commission – Historic Districts  | 04/24/24  |
+| Landmarks Preservation Commission – Individual Landmarks  | 04/24/24  |
+| Department of Information Telecommunications and Technology – Building Footprint Centroids  | 07/29/24 |
+| Department of Parks and Recreation – GreenThumb Garden Info   | 04/30/24  |
 
 ## Data dictionary
 
@@ -84,7 +84,7 @@ To create the table here the best way is to use Google Sheets (or similar) to fi
 
 This dataset has the following tables:
 
-* `pluto_latest` is the only table in this dataset.  Specific versions of PLUTO can be used by accessing their version number.  The versions of PLUTO available are: pluto_10v1, pluto_15v1, pluto_16v2, pluto_17v1, pluto_18v1, pluto_19v1, pluto_19v2, pluto_20v8, pluto_21v3, and pluto_22v1.
+* `pluto_latest` is the only table in this dataset.  Specific versions of PLUTO can be used by accessing their version number.  The versions of PLUTO available are: pluto_10v1, pluto_15v1, pluto_16v2, pluto_17v1, pluto_18v1, pluto_19v1, pluto_19v2, pluto_20v8, pluto_21v3, pluto_22v1, pluto_23v1, and pluto_24v2. 
 
 ## Example queries
 
