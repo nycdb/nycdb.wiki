@@ -1,11 +1,11 @@
 # HPD Local Law 44
 
-The `hpd_ll_44` dataset can be added to NYCDB by running:
+The `hpd_ll44` dataset can be added to NYCDB by running:
 
 ```
-> nycdb --download hpd_ll_44
-> nycdb --load hpd_ll_44
-> nycdb --verify hpd_ll_44
+> nycdb --download hpd_ll44
+> nycdb --load hpd_ll44
+> nycdb --verify hpd_ll44
 ```
 
 ## Provenance
@@ -28,17 +28,17 @@ You can download the [data dictionary XLSX](https://data.cityofnewyork.us/api/vi
 
 This dataset currently includes the following tables:
 
-* `hpd_ll_44_buildings`
-* `hpd_ll_44_projects`
+* `hpd_ll44_buildings`
+* `hpd_ll44_projects`
 
 And there are additional tables available on NYC Open data that we may add to this NYCDB dataset in the future:
-* `hpd_ll_44_disqualified_list`
-* `hpd_ll_44_rent_affordability`
-* `hpd_ll_44_unit_income_rent`
-* `hpd_ll_44_development_team`
-* `hpd_ll_44_wage_information`
-* `hpd_ll_44_other_city_financial_assistance`
-* `hpd_ll_44_tax_incentive`
-* `hpd_ll_44_lihtc`
-* `hpd_ll_44_developer_selection`
-* `hpd_ll_44_funding`
+* `hpd_ll44_disqualified_list`
+* `hpd_ll44_rent_affordability`
+* `hpd_ll44_unit_income_rent`
+* `hpd_ll44_development_team`
+* `hpd_ll44_wage_information`
+* `hpd_ll44_other_city_financial_assistance`
+* `hpd_ll44_tax_incentive`
+* `hpd_ll44_lihtc`
+* `hpd_ll44_developer_selection`
+* `hpd_ll44_funding`
