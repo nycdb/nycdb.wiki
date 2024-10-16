@@ -30,6 +30,7 @@ This dataset currently includes the following tables:
 
 * `hpd_ll44_buildings`
 * `hpd_ll44_projects`
+* `hpd_ll44_tax_incentive`
 
 And there are additional tables available on NYC Open data that we may add to this NYCDB dataset in the future:
 * `hpd_ll44_disqualified_list`
@@ -38,7 +39,6 @@ And there are additional tables available on NYC Open data that we may add to th
 * `hpd_ll44_development_team`
 * `hpd_ll44_wage_information`
 * `hpd_ll44_other_city_financial_assistance`
-* `hpd_ll44_tax_incentive`
 * `hpd_ll44_lihtc`
 * `hpd_ll44_developer_selection`
 * `hpd_ll44_funding`
