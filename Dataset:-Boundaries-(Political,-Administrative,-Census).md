@@ -26,7 +26,22 @@ You can download the metadata files for each table from the Department of City P
 
 This dataset has the following tables:
 
-
-* `nynta2010`
-* `nynta2020`
-
+- `nyad` (State Assembly Districts)
+- `nycg` (Congressional Districts)
+- `nyss` (State Senate Districts)
+- `nymc` (Municipal Court Districts)
+- `nycc` (City Council Districts)
+- `nyed` (Election Districts)
+- `nybb` (Borough Boundaries)
+- `nycd` (Community Districts)
+- `nysd` (School Districts)
+- `nypp` (Police Precincts)
+- `nyha` (Health Area)
+- `nyhc` (Health Center)
+- `nyfc` (Fire Companies)
+- `nyfb` (Fire Battalions)
+- `nyfd` (Fire Divisions)
+- `nynta2010` (Neighborhood Tabulation Areas (2010))
+- `nynta2020` (Neighborhood Tabulation Areas (2020))
+- `nyct2010` (Census Tracts (2010))
+- `nyct2020` (Census Tracts (2020))
