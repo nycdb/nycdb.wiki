@@ -8,220 +8,238 @@ nycdb --load hpd_complaints
 ```
 ## Provenance
 
-The dataset comes from the following datasets on NYC open data portal:
-* [Housing Maintenance Code Complaints](https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Complaints/uwyv-629c)
-	> Contains information about complaints.
-* [Complaint Problems](https://data.cityofnewyork.us/Housing-Development/Complaint-Problems/a2nx-4u46)
-	> Contains information about problems associated with complaints.
+The dataset comes from the following dataset on NYC open data portal:
+* [Housing Maintenance Code Complaints and Problems](https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Complaints-and-Problems/ygpa-z7cr)
 
 > The Department of Housing Preservation and Development (HPD) records complaints that are made by the public through the 311 Citizen Services Center, Code Enforcement Borough Offices or the internet for conditions which violate the New York City Housing Maintenance Code (HMC) or the New York State Multiple Dwelling Law (MDL). Each complaint is associated with one or more problems reported by the complainant. Problems are closed if a tenant verifies by phone that the condition was corrected or an inspection result is entered by an HPD inspector. A complaint is closed when all associated problems are closed.  
-> The initial file will contain all complaints received since March 4, 2013. The information is updated monthly. Each new file will contain the information about complaints that were opened or closed during the month covere
+
+**Note:** This dataset previously contained two separate table; one for complaints and one for problems. For each complaint there are one or more associated problems. Since 2023 HPD now releases a single dataset with complaints and problems joined together. 
 
 ## Data dictionary
 
-You can download the [data dictionary PDF](https://data.cityofnewyork.us/api/views/uwyv-629c/files/6d8919d1-2b80-4ec0-8640-d6c55461ce44?download=true&filename=Complaint%20Data%20Dictionary.pdf) for both tables. 
+You can download the [data dictionary XLSX](https://data.cityofnewyork.us/api/views/ygpa-z7cr/files/fe5092e0-bf34-403b-90f5-8322d2c7dfcd?download=true&filename=Housing_Maintenance_Code_Complaints_and_Problems_Data_Dictionary.xlsx).
 
 <details>
- <summary>Click to Expand the <code>hpd_complaints</code> Data Dictionary</summary>
+ <summary>Click to Expand the <code>hpd_complaints_and_problems</code> Data Dictionary</summary>
  <table class="table table-bordered table-hover table-condensed">
- <thead><tr><th title="Field #1">column_name</th>
- <th title="Field #2">data_type</th>
- <th title="Field #3">description</th>
- </tr></thead>
- <tbody><tr>
- <td>complaintid</td>
- <td>integer</td>
- <td>System generated unique identifier given to a complaint record</td>
- </tr>
- <tr>
- <td>buildingid</td>
- <td>integer</td>
- <td>Unique identifier given to a building record</td>
- </tr>
- <tr>
- <td>boroughid</td>
- <td>integer</td>
- <td>Borough code (1 = Manhattan, 2 = Bronx, 3 = Brooklyn, 4 = Queens, 5 = Staten Island)</td>
- </tr>
- <tr>
- <td>borough</td>
- <td>text</td>
- <td>Borough name</td>
- </tr>
- <tr>
- <td>housenumber</td>
- <td>text</td>
- <td>Complaint house number</td>
- </tr>
- <tr>
- <td>streetname</td>
- <td>text</td>
- <td>Complaint street name</td>
- </tr>
- <tr>
- <td>zip</td>
- <td>text</td>
- <td>Complaint zip code</td>
- </tr>
- <tr>
- <td>block</td>
- <td>integer</td>
- <td>Number assigned by DoF identifying the Tax block the lot is on</td>
- </tr>
- <tr>
- <td>lot</td>
- <td>integer</td>
- <td>Unique number assigned by DoF within a Block identifying a lot</td>
- </tr>
- <tr>
- <td>apartment</td>
- <td>text</td>
- <td>Number of the unit or apartment in a building</td>
- </tr>
- <tr>
- <td>communityboard</td>
- <td>integer</td>
- <td>Unique number identifying a Community District/Board, which is a political geographical area within a borough of the City of NY</td>
- </tr>
- <tr>
- <td>receiveddate</td>
- <td>date</td>
- <td>Date when the complaint was received</td>
- </tr>
- <tr>
- <td>statusid</td>
- <td>integer</td>
- <td>Numeric value representing the complaint status (1 = Open, 2 = Close)</td>
- </tr>
- <tr>
- <td>status</td>
- <td>text</td>
- <td>Complaint status</td>
- </tr>
- <tr>
- <td>statusdate</td>
- <td>date</td>
- <td>Date when the problem status was updated</td>
- </tr>
- <tr>
- <td>bbl</td>
- <td>char(10)</td>
- <td>A combination of three numeric codes--a 1-digit borough number, a block number (up to 5 digits) and a lot number (up to 4 digits)--designated and modified by the Department of Finance (DOF). BBLs are used by various city agencies to identify real estate for taxes, zoning, construction, and other purposes.</td>
- </tr>
- </tbody></table>
+<thead><tr><th title="Field #1">Column Name</th>
+<th title="Field #2">Data Type</th>
+<th title="Field #3">Description</th>
+<th title="Field #4">Expected Values</th>
+</tr></thead>
+<tbody><tr>
+<td>ReceivedDate</td>
+<td>date</td>
+<td>Date when the complaint was received</td>
+<td> </td>
+</tr>
+<tr>
+<td>ProblemID</td>
+<td>integer</td>
+<td>Unique identifier of this problem. There can be multiple problems associated with a single complaint</td>
+<td> </td>
+</tr>
+<tr>
+<td>ComplaintID</td>
+<td>integer</td>
+<td>Unique identifier of the complaint this problem is associated with. For each complaint there are one or more problems. </td>
+<td> </td>
+</tr>
+<tr>
+<td>BuildingID</td>
+<td>integer</td>
+<td>Unique identifier given to a building record</td>
+<td> </td>
+</tr>
+<tr>
+<td>Borough</td>
+<td>text</td>
+<td>Complaint borough</td>
+<td>Manhattan, Bronx, Brooklyn, Queens, Staten Island</td>
+</tr>
+<tr>
+<td>HouseNumber</td>
+<td>text</td>
+<td>Complaint house number</td>
+<td> </td>
+</tr>
+<tr>
+<td>StreetName</td>
+<td>text</td>
+<td>Complaint street name</td>
+<td> </td>
+</tr>
+<tr>
+<td>PostCode</td>
+<td>text</td>
+<td>Complaint zip code</td>
+<td> </td>
+</tr>
+<tr>
+<td>Block</td>
+<td>integer</td>
+<td>Number assigned by the NYC Dept of Finance identifying the tax block the lot is on</td>
+<td> </td>
+</tr>
+<tr>
+<td>Lot</td>
+<td>integer</td>
+<td>Unique number assigned by the NYC Dept of Finance within a Block identifying a lot</td>
+<td> </td>
+</tr>
+<tr>
+<td>Apartment</td>
+<td>text</td>
+<td>Number of the unit or apartment in a building</td>
+<td> </td>
+</tr>
+<tr>
+<td>CommunityBoard</td>
+<td>integer</td>
+<td>Unique number identifying a Community District/Board, which is a political geographical area within a borough of the City of NY</td>
+<td>1-18</td>
+</tr>
+<tr>
+<td>UnitType</td>
+<td>text</td>
+<td>Type of space where the problem was reported </td>
+<td>Apartment, Building, Building-Wide, Public area</td>
+</tr>
+<tr>
+<td>SpaceType</td>
+<td>text</td>
+<td>Type of space where the problem was reported</td>
+<td> </td>
+</tr>
+<tr>
+<td>Type</td>
+<td>text</td>
+<td>Code indicating the problem type</td>
+<td>Emergency, Hazardous, Immediate Emergency, Non emergency</td>
+</tr>
+<tr>
+<td>MajorCategory</td>
+<td>text</td>
+<td>The major category of the problem</td>
+<td> </td>
+</tr>
+<tr>
+<td>MinorCategory</td>
+<td>text</td>
+<td>The minor category of the problem</td>
+<td> </td>
+</tr>
+<tr>
+<td>ProblemCode</td>
+<td>text</td>
+<td>The problem code</td>
+<td> </td>
+</tr>
+<tr>
+<td>ComplaintStatus</td>
+<td>text</td>
+<td>The status of the complaint</td>
+<td>Close, Open</td>
+</tr>
+<tr>
+<td>ComplaintStatusDate</td>
+<td>date</td>
+<td>Date when the complaint status was updated</td>
+<td> </td>
+</tr>
+<tr>
+<td>ProblemStatus</td>
+<td>text</td>
+<td>The status of the problem</td>
+<td>Close, Open</td>
+</tr>
+<tr>
+<td>ProblemStatusDate</td>
+<td>date</td>
+<td>Date when the problem status was updated</td>
+<td> </td>
+</tr>
+<tr>
+<td>StatusDescription</td>
+<td>text</td>
+<td>Status description</td>
+<td> </td>
+</tr>
+<tr>
+<td>ProblemDuplicateFlag</td>
+<td>boolean</td>
+<td>Dupliate complaint Indicator </td>
+<td>N, Y</td>
+</tr>
+<tr>
+<td>ComplaintAnonymousFlag</td>
+<td>boolean</td>
+<td>Anonymous complaint Indicator </td>
+<td>N, Y</td>
+</tr>
+<tr>
+<td>UniqueKey</td>
+<td>text</td>
+<td>Unique identifier of a Service Request (SR) in the open data set. Links to the to the open dataset &#39;311 Service Requests from 2010 to Present&#39;</td>
+<td> </td>
+</tr>
+<tr>
+<td>Latitude</td>
+<td>numeric</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>Longitude</td>
+<td>numeric</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>CouncilDistrict</td>
+<td>char(2)</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>CensusTract</td>
+<td>text</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>Bin</td>
+<td>char(7)</td>
+<td>Building Identification Number, assigned by City Planning, for the address of the building identified in the complaint.</td>
+<td> </td>
+</tr>
+<tr>
+<td>BBL</td>
+<td>char(10)</td>
+<td>A combination of three numeric codes--a 1-digit borough number, a block number (up to 5 digits) and a lot number (up to 4 digits)--designated and modified by the Department of Finance (DOF). BBLs are used by various city agencies to identify real estate for taxes, zoning, construction, and other purposes.</td>
+<td> </td>
+</tr>
+<tr>
+<td>NTA</td>
+<td>text</td>
+<td>Neighborhood Tabulation Area. </td>
+<td> </td>
+</tr>
+</tbody></table>
 </details>
 
-<br>
-
-<details>
- <summary>Click to Expand the <code>hpd_complaint_problems</code> Data Dictionary</summary>
- <table class="table table-bordered table-hover table-condensed">
- <thead><tr><th title="Field #1">column_name</th>
- <th title="Field #2">data_type</th>
- <th title="Field #3">description</th>
- </tr></thead>
- <tbody><tr>
- <td>problemid</td>
- <td>integer</td>
- <td>Unique identifier of this problem</td>
- </tr>
- <tr>
- <td>complaintid</td>
- <td>integer</td>
- <td>Unique identifier of the complaint this problem is associated with</td>
- </tr>
- <tr>
- <td>unittypeid</td>
- <td>smallint</td>
- <td>Numeric code indicating the general type of space where the problem was reported</td>
- </tr>
- <tr>
- <td>unittype</td>
- <td>text</td>
- <td>General type of space where the problem was reported (APARTMENT, BUILDING-WIDE, or PUBLIC AREA)</td>
- </tr>
- <tr>
- <td>spacetypeid</td>
- <td>smallint</td>
- <td>Numeric code indicating the specific type of space where the problem was reported</td>
- </tr>
- <tr>
- <td>spacetype</td>
- <td>text</td>
- <td>Specific type of space where the problem was reported (BATHROOM, BEDROOM, AIR SHAFT, etc.)</td>
- </tr>
- <tr>
- <td>typeid</td>
- <td>smallint</td>
- <td>Numeric code indicating the problem type</td>
- </tr>
- <tr>
- <td>type</td>
- <td>text</td>
- <td>Problem type (EMERGENCY, HAZARDOUS, NON EMERGENCY, IMMEDIATE EMERGENCY, or REFERRAL)</td>
- </tr>
- <tr>
- <td>majorcategoryid</td>
- <td>smallint</td>
- <td>Numeric code indicating the major category of the problem</td>
- </tr>
- <tr>
- <td>majorcategory</td>
- <td>text</td>
- <td>The major category of the problem (HEATING, APPLIANCE, PLUMBING, etc.)</td>
- </tr>
- <tr>
- <td>minorcategoryid</td>
- <td>smallint</td>
- <td>Numeric code indicating the minor category of the problem</td>
- </tr>
- <tr>
- <td>minorcategory</td>
- <td>text</td>
- <td>The minor category of the problem (AIR-CONDITIONER, REFRIGERATOR, WATER-LEAKS, etc.)</td>
- </tr>
- <tr>
- <td>codeid</td>
- <td>smallint</td>
- <td>Numeric code indicating the problem code</td>
- </tr>
- <tr>
- <td>code</td>
- <td>text</td>
- <td>The problem code (NO HOT WATER, DAMAGED OR MISSING, HEAT ON IN SUMMER, etc.)</td>
- </tr>
- <tr>
- <td>statusid</td>
- <td>integer</td>
- <td>Numeric value representing the complaint status (1 = Open, 2 = Close)</td>
- </tr>
- <tr>
- <td>status</td>
- <td>text</td>
- <td>Complaint status</td>
- </tr>
- <tr>
- <td>statusdate</td>
- <td>date</td>
- <td>Date when the problem status was updated</td>
- </tr>
- <tr>
- <td>statusdescription</td>
- <td>text</td>
- <td>Status description</td>
- </tr>
- </tbody></table>
-</details>
 
 ## Tables
 
-* `hpd_complaints` has the data from the Housing Maintenance Code Complaints dataset mentioned above.
-
-* `hpd_complaint_problems` has the data from the Complaint Problems dataset mentioned above.
+* `hpd_complaints_and_problems` is the only table in this dataset.
 
 ## Example queries
 
 Following are some useful SQL queries related to the dataset.
+
+
+<details>
+ <summary>Archived queries from before separate problems and complaints tables were combined</summary>
 
 ### Get properties with most building-wide heat complaints
 
@@ -248,3 +266,4 @@ INNER JOIN no_heat_problems AS p
 GROUP BY c.bbl
 ORDER BY no_heat_complaints desc;
 ```
+</details>
