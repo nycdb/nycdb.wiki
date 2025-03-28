@@ -210,19 +210,19 @@ You can download the [data dictionary XLSX](https://data.cityofnewyork.us/api/vi
 <tr>
 <td>Bin</td>
 <td>char(7)</td>
-<td>Building Identification Number, assigned by City Planning, for the address of the building identified in the complaint.</td>
+<td>Building Identification Number, assigned by City Planning, for the address of the building identified in the complaint. <a href="https://github.com/nycdb/nycdb/wiki/Glossary#building-identification-number-bin">Read more about BIN</a></td>
 <td> </td>
 </tr>
 <tr>
 <td>BBL</td>
 <td>char(10)</td>
-<td>A combination of three numeric codes--a 1-digit borough number, a block number (up to 5 digits) and a lot number (up to 4 digits)--designated and modified by the Department of Finance (DOF). BBLs are used by various city agencies to identify real estate for taxes, zoning, construction, and other purposes.</td>
+<td>A combination of three numeric codes--a 1-digit borough number, a block number (up to 5 digits) and a lot number (up to 4 digits)--designated and modified by the Department of Finance (DOF). BBLs are used by various city agencies to identify real estate for taxes, zoning, construction, and other purposes. <a href="https://github.com/nycdb/nycdb/wiki/Glossary#borough-block-lot-bbl">Read more about BBL</a></td>
 <td> </td>
 </tr>
 <tr>
 <td>NTA</td>
 <td>text</td>
-<td>Neighborhood Tabulation Area. </td>
+<td>Neighborhood Tabulation Area. <a href="https://github.com/nycdb/nycdb/wiki/Glossary#neighborhood-tabulation-area-nta">Read more about NTAs</a></td>
 <td> </td>
 </tr>
 </tbody></table>
