@@ -20,6 +20,7 @@ There is unfortunately no official data dictionary or documentation for this dat
 This dataset has the following tables:
 
 * `nycha_bbls_18` is the only table in this dataset currently and contains the data from the 2018 Block and Lot Guide. 
+* `nycha_bbls_24` is the only table in this dataset currently and contains the data from the 2024 Block and Lot Guide. 
 
 NYCHA updates their Block and Lot Guide every few years so new tables can be added using this syntax.  
 
